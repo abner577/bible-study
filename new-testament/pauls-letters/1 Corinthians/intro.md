@@ -1,11 +1,11 @@
 ## 1st Corinthians intro
-- While Romans focuses heavily on the foundations of the Christian faith (sin, salvation, forgiveness, righthouess, faith and Gods grace) --> 1 Corinthians focuses more on how Christians hould live and conduct themselves, both individually and collectively as a church.
-- Throughout this book, we see Paul addresses real problems within an established Christian community and explain how the teachings of Jesus should influence practically ever aspect of a believers life.
+- While Romans focuses heavily on the foundations of the Christian faith (sin, salvation, forgiveness, righthouess, faith and Gods grace) --> 1 Corinthians focuses more on how Christians should live and conduct themselves, both individually and collectively as a church.
+- Throughout this book, we see Paul addresses real problems within an established Christian community and explain how the teachings of Jesus should influence practically every aspect of a believers life.
 
-- Its main purposes was to correct problem within the church and instruct believers on Christian living, unity, and spiritual maturity.
+- Its main purposes was to correct problems within the church and instruct believers on Christian living, unity, and spiritual maturity.
 
 ## Historical and cultural context
-- Corinth = A prosperous Roman city, it was an important cente rof commerce, trade, and culturual exchange.
+- Corinth = A prosperous Roman city, it was an important center of commerce, trade, and culturual exchange.
 - Corinth was home to people of diff ethnic background, including pagan worship (Paganism can refer to polytheism or the worship of more than one god).
 
 - Understanding the culture of Corinth is important because many of the problems Paul addresses arose from Christians continuing to adopt the values and behaviors of the society around them. Although many of these people had accepted Christ, many were still struggling to separate their former way of life from their new identity as Christians.
@@ -15,8 +15,8 @@ If you remember from our reading of Acts 18, Paul had previously traveled to Cor
 - Since Paul had personally established the church in Corinth, this meant he had an existing relationship with many of its believers and felt a personal responsibility for their spiritual development.
 
 ## Why was this book written?
-1. First, Paul received reported from people associated with divisions within the church.
-2. The Corinthians themselves had written to Paul asking for guidance on various matters. These included marriage, food sacrified to idlos and spiritual gifts.
+1. First, Paul received reports from people associated with divisions within the church.
+2. The Corinthians themselves had written to Paul asking for guidance on various matters. These included marriage, food sacrified to idols and spiritual gifts.
     - Paul therefore writes both to correct existing problems and answer questions about how Christians should live.
 
 ## Main themes
