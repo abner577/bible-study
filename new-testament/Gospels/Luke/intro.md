@@ -1,4 +1,4 @@
-- Like was a physician and companion of Paul. Paul was probably a Gentile and his Gospel emphasizes that Jesus came not only for Israel but for all people. 
+- Luke was a physician and companion of Paul. Paul was probably a Gentile and his Gospel emphasizes that Jesus came not only for Israel but for all people. 
 
 - Luke carefully investigated the events surronding Jesus life and arranged them into an orderly account for someone named Theophilus.
 

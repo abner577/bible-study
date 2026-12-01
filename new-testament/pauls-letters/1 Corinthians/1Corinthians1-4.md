@@ -63,7 +63,7 @@ Gold, silver and costly stones	Faithful, enduring work that withstands God's jud
 Wood, hay and straw	Work of poor spiritual quality that does not withstand God's judgment.
 Fire	God's judgment, revealing the true quality of each person's work.
 
-Verse 15: Suffering loss but still being saved --> Here Paul is making an important distinction between salvation and the reward for ur work. A believer may have Christ as their foundation but perform work that lacks genuine spiritual value. When God judgs that work, it may be found worthless, and the person will lose the reward associated with it. However, that person themselves may still be saved.
+Verse 15: Suffering loss but still being saved --> Here Paul is making an important distinction between salvation and the reward for ur work. A believer may have Christ as their foundation but perform work that lacks genuine spiritual value. When God judges that work, it may be found worthless, and the person will lose the reward associated with it. However, that person themselves may still be saved.
 - This is where the: "Only as one escaping through the flames" like the flames of your house being burned down, sure you come out saved, you come out alive but with nothing.
 
 **4. The church as Gods temple (16-17)**
