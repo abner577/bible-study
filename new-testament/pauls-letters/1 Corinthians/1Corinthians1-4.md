@@ -53,7 +53,7 @@ Paul returns to the issue of divisions within church, identifying their jealousy
 **2. Gods responsible for spiritual growth (5-9)**
 - Here we are capturing the distinction between human responsibility and divine power. We can plant the seed we can water it (i.e. We can introduce someone to Chirst, teach them, encourage them) but we cannot produce spiritual transformation through our own power.
 
-- Verse 8 is a great reminder that our work still matters thought. God has assigne dus responsibilities and we will be rewarded according to our labor.
+- Verse 8 is a great reminder that our work still matters though. God has assigned us responsibilities and we will be rewarded according to our labor.
 
 **3. Christ as the foundation**
 - So here Paul is actually talking about the foundation upon which the church is built. Whereas the parable I was remembering (In Matthew 7 --> The parable of the wise and foolish builders). Here Paul uses construction materials to represent the different qualities of work that people perform upon the foundation of Christ.
@@ -70,3 +70,30 @@ Verse 15: Suffering loss but still being saved --> Here Paul is making an import
 - Paul is reffering to the church collectively here rather than as the individual. So what Paul is doing here is that hes talking about the jealousy & quarelling that was mentioned earlier in the chapter and saying hey if you are participating in these destructive actions and teachings then you are damaging something that belongs to God and is sacred to Him (the church). And verse 17 gives a timely warning for that
 
 Then in verses 18-20 --> Paul is telling us to abandom our confidence in worldy wisdom as the standard of truth, a person must be willing to appear foolish by the worlds standard in order to embrace Gods wisdom. This may require adopting values or teachings that the world considers irrational.
+
+## 1 Corinthians 4
+Paul describes true apostleship as faithfully serving Christ and taking responsibility for what God has entrusted to His servants. He confronts the Corinthians' pride and arrogance by contrasting their attitudes with the suffering, humility and sacrifices of the apostles. He concludes by addressing them as his spiritual children, urging them to imitate his example and warning them of the need for correction.
+
+**1. Faithfulness and judgment (1-5)**
+- (v. 2) --> Being faithful with what God has `entrusted` to us --> Whatever God has entrusted to us whatever knowledge or spiritual gifts we need to use them faithfully for His purposes.
+- (v. 5) --> Leave the ultimate judging to the Lord, hes the only one that has the ability to expose the motives of the heart we can only observe someones actions. Of course we can exercise judgment in love when it ccomes to correcting or rebuking a brother but not judgment in the typical sense.
+
+**2. Pride and boasting (6-7)**
+- When Paul says: "Do not go beyond what is written" --> We can interpret this as the importance of remaining within the boundaries of Gods revealed teachings rather than elevating human opinions and judgments above them. Stay grounded in truth which is the word dont go try adding these that arent there of ur own judgment.
+
+- (v. 7) --> Paul is dismantling the basis for human pride by reminding the Corinthians that everything they possess spiritually comes from Gods grace. Why boast in your accomplishments as if it were you who did it alone, as if God isnt the source of our abilities and the opportunities that made them possible.
+
+**3. The suffering of the apostles (8-13)**
+- (v. 8) --> Here Paul is speaking sarcastically, hes saying that the Corinthians are acting as though they have already attained complete spiritual maturity, they consider themselves spiritually superior despite all the problems within their church.
+
+The apostles compared with the Corinthians
+The Corinthians' perception of themselves	The apostles' experience
+Wise	Fools for Christ
+Strong	Weak
+Honored	Dishonored
+Rich and reigning	Hungry, thirsty and mistreated
+
+- Paul is exposing the contradiction between the Corinthians pride and the lives of the very apostles thorugh who they received the gospel. Paul is expressing the genuine hardships of apostleship, hes using his experiences to demonstrate what faithful service to Christ actually looks like.
+
+**4. Pauls warning to his spiritual children (14-21)**
+- Paul explains that his intention isnt to shame the Corinthians but to warn them as his beloved children.
