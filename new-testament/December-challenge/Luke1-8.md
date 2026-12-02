@@ -20,3 +20,11 @@ The angel Gabriel appears to Zechariah while he is burning incense in the temple
 5. Praising God in all circumstances (v. 64) --> After approximately nine months of being unable to speak, Zechariah's first recorded response is to praise God. Rather than expressing frustration over his previous circumstances.
 
 6. Zechariahs prophecy (v. 67-79) --> The horn of salvation symbolizes a powerful Savior, Jesus, while John is identified as the prophet of the Most High, whose purpose is to prepare the way for the Lord. The forgiveness of sins anticipates Christ's redemptive work, and the rising sun coming down from heaven symbolizes Jesus coming down and bringing light and salvation to those living in spiritual darkness.
+
+## Luke 2
+Mary and Joseph travel from Nazareth to Bethlehem for Caesar Augustus's census, where Jesus is born and placed in a manger; angels announce his birth to shepherds, who visit and praise God, and Jesus is later presented at the temple, where Simeon and Anna recognize him as the promised Savior. At twelve years old, Jesus stays behind in Jerusalem after the Passover festival, and his parents find him three days later among the teachers in the temple courts, before he returns to Nazareth with them.
+
+God's faithfulness to his promises (vv. 20, 29). This continues the theme we identified in Luke 1: no word from God will ever fail. The shepherds witnessed exactly what had been announced to them, and Simeon witnessed the fulfillment of God's personal promise to him.
+
+Simeon's satisfaction in salvation (vv. 29–32). Simeon is referring to himself when he asks God to dismiss his servant in peace. Verse 26 explains that the Holy Spirit had revealed to him that he would not die before seeing the Messiah. Now that he has seen Jesus, he is ready to die in peace, knowing that God's promise has been fulfilled.
+What is beautiful is that Simeon did not need to witness Jesus' ministry, miracles, crucifixion or resurrection to rejoice. Simply seeing the promised Savior was enough for him to praise God. This is a powerful example of how we should value and receive the gift of salvation.

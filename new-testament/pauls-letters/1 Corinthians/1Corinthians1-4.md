@@ -96,4 +96,4 @@ Rich and reigning	Hungry, thirsty and mistreated
 - Paul is exposing the contradiction between the Corinthians pride and the lives of the very apostles thorugh who they received the gospel. Paul is expressing the genuine hardships of apostleship, hes using his experiences to demonstrate what faithful service to Christ actually looks like.
 
 **4. Pauls warning to his spiritual children (14-21)**
-- Paul explains that his intention isnt to shame the Corinthians but to warn them as his beloved children.
+- Paul explains that his intention isnt to shame the Corinthians but to warn them as his beloved children. 
