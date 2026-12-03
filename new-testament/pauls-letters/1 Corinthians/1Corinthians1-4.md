@@ -76,7 +76,7 @@ Paul describes true apostleship as faithfully serving Christ and taking responsi
 
 **1. Faithfulness and judgment (1-5)**
 - (v. 2) --> Being faithful with what God has `entrusted` to us --> Whatever God has entrusted to us whatever knowledge or spiritual gifts we need to use them faithfully for His purposes.
-- (v. 5) --> Leave the ultimate judging to the Lord, hes the only one that has the ability to expose the motives of the heart we can only observe someones actions. Of course we can exercise judgment in love when it ccomes to correcting or rebuking a brother but not judgment in the typical sense.
+- (v. 5) --> Leave the ultimate judging to the Lord, hes the only one that has the ability to expose the motives of the heart we can only observe someones actions. Of course we can exercise judgment in love when it comes to correcting or rebuking a brother but not judgment in the typical sense.
 
 **2. Pride and boasting (6-7)**
 - When Paul says: "Do not go beyond what is written" --> We can interpret this as the importance of remaining within the boundaries of Gods revealed teachings rather than elevating human opinions and judgments above them. Stay grounded in truth which is the word dont go try adding these that arent there of ur own judgment.
@@ -93,7 +93,7 @@ Strong	Weak
 Honored	Dishonored
 Rich and reigning	Hungry, thirsty and mistreated
 
-- Paul is exposing the contradiction between the Corinthians pride and the lives of the very apostles thorugh who they received the gospel. Paul is expressing the genuine hardships of apostleship, hes using his experiences to demonstrate what faithful service to Christ actually looks like.
+- Paul is exposing the contradiction between the Corinthians pride and the lives of the true apostles. Paul is expressing the genuine hardships of apostleship, hes using his experiences to demonstrate what faithful service to Christ actually looks like.
 
 **4. Pauls warning to his spiritual children (14-21)**
 - Paul explains that his intention isnt to shame the Corinthians but to warn them as his beloved children. 
