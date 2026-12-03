@@ -27,4 +27,21 @@ Mary and Joseph travel from Nazareth to Bethlehem for Caesar Augustus's census, 
 God's faithfulness to his promises (vv. 20, 29). This continues the theme we identified in Luke 1: no word from God will ever fail. The shepherds witnessed exactly what had been announced to them, and Simeon witnessed the fulfillment of God's personal promise to him.
 
 Simeon's satisfaction in salvation (vv. 29–32). Simeon is referring to himself when he asks God to dismiss his servant in peace. Verse 26 explains that the Holy Spirit had revealed to him that he would not die before seeing the Messiah. Now that he has seen Jesus, he is ready to die in peace, knowing that God's promise has been fulfilled.
-What is beautiful is that Simeon did not need to witness Jesus' ministry, miracles, crucifixion or resurrection to rejoice. Simply seeing the promised Savior was enough for him to praise God. This is a powerful example of how we should value and receive the gift of salvation.
+What is beautiful is that Simeon did not need to witness Jesus' ministry or miracles. Simply seeing the promised Savior was enough for him to praise God. This is a powerful example of how we should value and receive the gift of salvation.
+
+## Luke 3
+Winnowing fork = agricultural pitchfork used to toss threshed grain into the air so the wind blows away the husks and straw while the heavier grain falls back down.
+Exhorted = Coming alongside someone to strongly encourage them toward spiritual growth and obedience.
+
+John the Baptist begins preaching a baptism of repentance for the forgiveness of sins throughout the region of the Jordan, instructing people on how to live repentant lives, and announcing the coming of Jesus before being imprisoned by Herod for rebuking his sins. Jesus is baptized, the Holy Spirit descends upon him in bodily form like a dove.
+
+**Reflections & Teachings:**
+- (v.7) --> The coming wrath, what John is essentially doing here is challenging the sincerity of the people coming to be baptized. Calling them a brood of vipers is a strong rebuke of their sinful condition. John is questioning whether these people genuinely desire to turn away from sin or whether they simply want to escape its consequences.
+
+- Producing fruit in keeping with repentance (v.8) --> Genuine repentance involves a change of heart and mind that should result in a change of behavior. Good works dont purchase forigveness; rather they are evidence of genuine repentance.
+
+- Being descendants of Abraham (v.8) --> John is telling them that just because they belong to Gods chosen people doesnt guarantee their salvation. They arent irreplaceable, sure their ancestry is significant but God can replace you he can raise more of you out of stones if he wants.
+
+*The winnowing fork*
+- John is indeed referring to Jesus. The wheat represents those who belong to him, the barn represents their gathering into safety, and the chaff represents those who face judgment. The unquenchable fire emphasizes the seriousness of divine judgment.
+- Whats important to note is the transition from verse 17 to verse 18, where Luke describes John's preaching as proclaiming the good news and as EXHORTING the people. The warning about judgment is not presented as contrary to the good news. Rather, it helps people recognize their need for salvation. John is not merely condemning people; he is calling them toward repentance and walking with them and genuinely desiring the best for them.
