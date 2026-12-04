@@ -45,3 +45,26 @@ John the Baptist begins preaching a baptism of repentance for the forgiveness of
 *The winnowing fork*
 - John is indeed referring to Jesus. The wheat represents those who belong to him, the barn represents their gathering into safety, and the chaff represents those who face judgment. The unquenchable fire emphasizes the seriousness of divine judgment.
 - Whats important to note is the transition from verse 17 to verse 18, where Luke describes John's preaching as proclaiming the good news and as EXHORTING the people. The warning about judgment is not presented as contrary to the good news. Rather, it helps people recognize their need for salvation. John is not merely condemning people; he is calling them toward repentance and walking with them and genuinely desiring the best for them.
+
+## Luke 4
+Jesus is led by the Holy Spirit into the wilderness, where he is tempted by the devil for forty days but remains obedient to God, before returning to Galilee and proclaiming the fulfillment of Isaiah's prophecy in Nazareth, where the people ultimately reject him and attempt to kill him. Jesus then goes to Capernaum, teaches with authority, casts out demons, heals Simon's mother-in-law
+
+**Reflections & Teachings:**
+1. (v. 1) Being led by the Holy Spirit --> The important thing to recognize here is that the Spirit led Jesus into a place of hardship, not comfort. Being led by the Spirit does not necessarily mean that our circumstances will become easier or that we will immediately understand where God is leading us. We are called to trust his wisdom above our own understanding.
+
+2. (v. 12) Dont put the Lord to the test --> Putting God to the test can mean that you may be demanding that God provide himself or deliberately creating circumstances in which we expect God to intervene on our behalf. Fiath means trusting Gods faithfulness, not demanding that he demonstrate it on our term.
+
+3. (v. 13) Until an opportune time --> This wording is very significant. Because Jesus' victory over these temptations did not mean that the devil had permanently abandoned his efforts. It connects directly with 1 Peter 5:8, which instructs believers to remain alert because the devil is continually looking for someone to devour.
+
+4. (v. 16-30) Jesus rejected at Nazareth
+What does it mean that no prophet is accepeted in his hometown?
+- Jesus is speaking about the tendency of people to reject a prophet because they are already familiar with him personally. The people of Nazareth had watched Jesus grow up and knew him as Joseph's son. They struggled to recognize that someone they had known throughout his childhood could actually be the promised Messiah.
+- In verse 23, Jesus anticipates that they will demand that he perform the same miracles they had heard about in Capernaum. They seemingly expected special treatment because Nazareth was his hometown.
+
+*What is Jesus referring to in verses 25-27?*
+- Elijah and the widow of Zarephath (1 Kings 17): During a severe famine in Israel, God sent the prophet Elijah to a widow in Sidon, outside Israel. Although there were many Israelite widows suffering from the famine, God miraculously provided for this Gentile widow and her household.
+- Elisha and Naaman (2 Kings 5): Naaman was a Syrian military commander suffering from leprosy. Although many Israelites suffered from leprosy, Naaman, a foreigner, was the one who received healing through the prophet Elisha after obeying his instructions.
+
+*So why did this make the people so mad?* --> Because Jesus was challenging their sense of religious entitelment. The people of Nazareth expected special treatment because Jesus was from their hometown, but Jesus reminded them that even throughout Israel's history, God had extended his blessings to foreigners. Furthermore, by comparing their situation to the days of Elijah and Elisha, Jesus was implicitly comparing their unbelief to the unbelief of Israel during those periods.
+
+5. (v. 39) Waiting on them --> Yes, it means serving them, much like a waiter would. The Greek word diakoneō means to serve, minister to or attend to someone's needs. There is a spiritual application here: When we receive God's blessings, our response should be like this womans, we should express our gratitude not only through words but also through action and service.

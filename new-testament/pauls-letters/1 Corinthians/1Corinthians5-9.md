@@ -1,14 +1,14 @@
 ## 1 Corinthians 5
-leaven = A fermenting agent--typically a piece of old fermented dough or yeast that is added to bread dough to make it rise. A small amount spread through an entire batch of dough.
+leaven = A fermenting agent--typically a piece of old fermented dough or yeast that is added to bread dough to make it rise. A small amount spreads through an entire batch of dough.
 
-Paul addresses a case of sexual immorality within the church, rebuking the congregation for tolerating such behavior rather than mourning over it and exercising discipline. He explains that allowing unrepentant sin to continue within the church can negatively affect the entire body of Christ.
+Paul addresses a case of sexual immorality within the church, rebuking the congregation for tolerating such behavior rather than exercising discipline. He explains that allowing unrepentant sin to continue within the church can negatively affect the entire body of Christ.
 
 **1. Mourning and correcting out of love (v. 1-2)**
-- Paul doesnt tell the Corinthians to celebrate the removal of this man or develop a sense of moral superiority. Instead they should love their brother so much that they should grieve over his spiritual condition. Love someone does NOT mean making them comfortable in their sin or tolerating it. Genuinely loving someone is wanting what is best for them, even if that requires harshly correcting them and making it uncomfortable.
+- Paul doesnt tell the Corinthians to celebrate the removal of this man or develop a sense of moral superiority. Instead they should love their brother so much that they should grieve over his spiritual condition. To Love someone does NOT mean making them comfortable in their sin or tolerating it. Genuinely loving someone is wanting what is best for them, even if that requires harshly correcting them and making it uncomfortable.
 - The purpose of church discipline should ultimately be repentance and restoration, not humiliation or rejection for its own sake.
 
 *Exercising Judgment in Christ (v. 3-5)*
-- Theres a difference between judging someones ultimate standing before God or assuming we know the motive of their heart. Paul is exercising the 2nd kind of judgment, his authority comes from Christ rather than his personal references or a sense of superiority. Your judgmet must actually be consistent with Scripture and exercised with humility and love.
+- Theres a difference between judging someones ultimate standing before God or assuming we know the motive of their heart. Paul is exercising the 2nd kind of judgment, his authority comes from Christ rather than his personal references or a sense of superiority. Your judgment must actually be consistent with Scripture and exercised with humility and love.
 
 **2. A little yeast leavens the whole batch (v. 6-8)**
 - The yeast here represents the individual engaging in sinful behavior but also the congregations willingness to tolerate it. And notice how Paul tells them to become an unleavened batch *as they really are*. Because through Christ, weve truly received a new identity that is `who we really are`.
@@ -17,3 +17,23 @@ Paul addresses a case of sexual immorality within the church, rebuking the congr
 - Paul makes it very explicitly. He does not expect Christians to completely separate themselves from sinful people in the world. Otherwise, as he explains in verse 10, they would have to leave the world altogether.
 - Its also important to distinguish between a believer struggling against sin and a believer willingly continuing in sin without repentance.
 - We should hold one another accountable because we have collectively committed ourselves to following Christ. We should not expect those who have not accepted Christ to live according to that same commitment.
+
+## 1 Corinthians 6
+Paul addresses lawsuits among believers, rebuking the Corinthians for their inability to resolve disputes within the church and their willingness to wrong one another. He then addresses sexual immorality, explaining that Christian freedom does not mean everything is beneficial. He reminds believers that their bodies are members of Christ and temples of the Holy Spirit.
+
+**1. Lawsuits among believers (v. 1-8)**
+- (v. 1-6) --> Seeking judgement outside the church, why seek judgment over these trivial/personal matters from people that live in way that is opposite to you? Also think about how this reflects upon the church, if believers preach love, forgiveness, and unity but contunially go against what they are preaching then how is that going to look from the outside.
+
+* (v. 2-3)* --> The idea that we will judge the world is mentioned elsewhere in SCripture, but regarding the judgment of Angels specifically this is the only verse that mentions this and Paul doesnt like expand on it so it isnt the most important thing. The important thing to understand is that Pauls argument is: "If believers will participate in God's judgment over matters of such great significance, how can they not resolve relatively small disputes among themselves now?"
+
+*(v. 7-8) Why not rather be wronged?* --> Someone may win the lawsuit but still suffer a spiritual defeat because they allowed selfishness and personal gain to become more important than their relationship with their sibling in Christ. So its a lose-lose situation, and its ALREADY A COMPLETE DEFEAT.
+
+**2. Sexual Immorality (v. 12-20)**
+- Verse 12; Not everything is beneficial --> l. As Christians, we should not approach every decision by simply asking how much we can get away with without technically committing a sin. Instead, we should also consider whether our decisions glorify God
+- "I will not be mastered by anything" --> Something may not be inherently sinful, but if it beings to control our lives or interfere with our relationship with God it becomes spiritually problematic.
+
+*(v. 15-17 Our bodies are members of Christ)* --> Our physiccal bodies arent separate from our spiritual relationship with Christ. Sexual relations is NOT just a physical activity, you are sinning against your own body, what believers do with their bodies should reflect that relationship.
+
+*v. 18 FLEE from sexual immorality* --> There is a huge emphasis on the word FLEE, We must at all costs absolutely run away from it, dont even think about entertaining it even a little bit. Theres no other way around it, just look at the history you WILL FALL if you dont RUN from it.
+
+*v. 19-20 You are not your own* --> Our obedience isnt an attempt to repay Christ, but a response of gratitude for what He has already accomplished for us.
