@@ -24,7 +24,7 @@ Paul addresses lawsuits among believers, rebuking the Corinthians for their inab
 **1. Lawsuits among believers (v. 1-8)**
 - (v. 1-6) --> Seeking judgement outside the church, why seek judgment over these trivial/personal matters from people that live in way that is opposite to you? Also think about how this reflects upon the church, if believers preach love, forgiveness, and unity but contunially go against what they are preaching then how is that going to look from the outside.
 
-* (v. 2-3)* --> The idea that we will judge the world is mentioned elsewhere in SCripture, but regarding the judgment of Angels specifically this is the only verse that mentions this and Paul doesnt like expand on it so it isnt the most important thing. The important thing to understand is that Pauls argument is: "If believers will participate in God's judgment over matters of such great significance, how can they not resolve relatively small disputes among themselves now?"
+*(v. 2-3)* --> The idea that we will judge the world is mentioned elsewhere in Scripture, but regarding the judgment of Angels specifically this is the only verse that mentions this and Paul doesnt like expand on it so it isnt the most important thing. The important thing to understand is that Pauls argument is: "If believers will participate in God's judgment over matters of such great significance, how can they not resolve relatively small disputes among themselves now?"
 
 *(v. 7-8) Why not rather be wronged?* --> Someone may win the lawsuit but still suffer a spiritual defeat because they allowed selfishness and personal gain to become more important than their relationship with their sibling in Christ. So its a lose-lose situation, and its ALREADY A COMPLETE DEFEAT.
 
@@ -37,3 +37,33 @@ Paul addresses lawsuits among believers, rebuking the Corinthians for their inab
 *v. 18 FLEE from sexual immorality* --> There is a huge emphasis on the word FLEE, We must at all costs absolutely run away from it, dont even think about entertaining it even a little bit. Theres no other way around it, just look at the history you WILL FALL if you dont RUN from it.
 
 *v. 19-20 You are not your own* --> Our obedience isnt an attempt to repay Christ, but a response of gratitude for what He has already accomplished for us.
+
+## 1 Corinthians 7
+Concession = A permission or allowance granted becauseof human weakness or limitations.
+
+Paul addresses marriage, singleness, sexual relations within marriage, divorce and marriages between believers and unbelievers. He encourages Christians to remain faithful to God regardless of their circumstances, while explaining the practical advantages of remaining unmarried. Throughout the chapter, Paul distinguishes between commands, personal advice and recommendations based on the circumstances of the time.
+
+Paul advises against marriage, but Scripture consistently presents amrriage as something good and established by God. Hes not saying its a sin, hes just advises against it and explain how theres 2 legitimate ways to live, his preference for singleness is primarily practical.
+
+**1. Concerning married life (v. 1-9)**
+Paul emphasizes the mutual responsibilities of husbands and wives. Neither spouse should approach marriage exclusively according to their own desires. Both should care for the needs of the other. Paul makes this responsibility completely reciprocal. Neither side has greater authority.
+In verse 7, Paul acknowledges that each person has their own gift from God, not everyone is necessarily called to live as Paul did.
+
+**2. Marriage between beliebers and unbelievers (v. 12-16)**
+Paul is simply referring to an unbelieving spouse who willingly continues the marital relationship despite their partner's faith. It does not mean that they are willing to convert or accept Christianity as true. But we need to distinguish what hes really talking about:
+
+We must distinguish between choosing to marry an unbeliever and becoming a believer while already married to an unbeliever.
+- Paul is primairly addressing the second situation.
+
+*(v. 14) The unbeliebing spouse being sanctified* --> Sanctification in this context doesnt mean salvation. Paul is explaining that the marriage isnt spiritually contaminated or invalidated because one spouse is an unbeliever. And the same principle applies to their children.
+
+**3. Remaining in the situation in which God called you (v. 17-24)**
+- Paul isnt telling Christians they must remain in the exact same circumstances for the rest of their lives. In fact in verse 21, it demonstrates that Paul isnt saying that circumstances shouldnt change. His point is that you dont need to change your external circumstances in order to begin faithfully serving God. Dont wait. He meets you where you are at. You can being serving God wherever you currently find yourself.
+
+In Verses 22-23 Paul reminds us that we were bought at a price, if we were bought that means we belong to someone else. And that someone else is Christ, our lives belong to Him, rather than to ourselves or other human beings.
+
+**4. The present crisis and undivided devotion (v. 25-35)**
+- The things after verse 26 are grounded in the present crisis. Paul recognizes that marriage brings additional responsibilities and concerns, which may become particularly difficult during times of hardship. 
+- When Paul explains the advantages of singleness in verses 32–35, he is not suggesting that married Christians are less faithful to God. Rather, married Christians have legitimate responsibilities toward their spouses that unmarried Christians do not have. Caring for your spouse can itself be an act of serving God. However, an unmarried person may have greater flexibility, time and fewer competing responsibilities when dedicating themselves to ministry.
+
+- Verse 35 ultimately clarified Pauls intentions tho: Hes giving this advice for their benefit, not to restrict them, but to encourage undivided devotion to the Lord.

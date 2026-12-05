@@ -52,9 +52,9 @@ Jesus is led by the Holy Spirit into the wilderness, where he is tempted by the 
 **Reflections & Teachings:**
 1. (v. 1) Being led by the Holy Spirit --> The important thing to recognize here is that the Spirit led Jesus into a place of hardship, not comfort. Being led by the Spirit does not necessarily mean that our circumstances will become easier or that we will immediately understand where God is leading us. We are called to trust his wisdom above our own understanding.
 
-2. (v. 12) Dont put the Lord to the test --> Putting God to the test can mean that you may be demanding that God provide himself or deliberately creating circumstances in which we expect God to intervene on our behalf. Fiath means trusting Gods faithfulness, not demanding that he demonstrate it on our term.
+2. (v. 12) Dont put the Lord to the test --> Putting God to the test can mean that you may be demanding that God provide himself or deliberately creating circumstances in which we expect God to intervene on our behalf. Faith means trusting Gods faithfulness, not demanding that he demonstrate it on our terms.
 
-3. (v. 13) Until an opportune time --> This wording is very significant. Because Jesus' victory over these temptations did not mean that the devil had permanently abandoned his efforts. It connects directly with 1 Peter 5:8, which instructs believers to remain alert because the devil is continually looking for someone to devour.
+3. (v. 13) Until an opportune time --> This wording is very significant. Because Jesus' victory over these temptations did not mean that the devil had permanently abandoned him. It connects directly with 1 Peter 5:8, which instructs believers to remain alert because the devil is continually looking for someone to devour.
 
 4. (v. 16-30) Jesus rejected at Nazareth
 What does it mean that no prophet is accepeted in his hometown?
@@ -68,3 +68,19 @@ What does it mean that no prophet is accepeted in his hometown?
 *So why did this make the people so mad?* --> Because Jesus was challenging their sense of religious entitelment. The people of Nazareth expected special treatment because Jesus was from their hometown, but Jesus reminded them that even throughout Israel's history, God had extended his blessings to foreigners. Furthermore, by comparing their situation to the days of Elijah and Elisha, Jesus was implicitly comparing their unbelief to the unbelief of Israel during those periods.
 
 5. (v. 39) Waiting on them --> Yes, it means serving them, much like a waiter would. The Greek word diakoneō means to serve, minister to or attend to someone's needs. There is a spiritual application here: When we receive God's blessings, our response should be like this womans, we should express our gratitude not only through words but also through action and service.
+
+## Luke 5
+Wineskin = Ancient container made from animal hide used to store and transport liquids.
+
+Jesus performs the miraculous catch of fish and calls Simon Peter, James and John to follow him, before healing a man with leprosy and forgiving and healing a paralyzed man whose friends lower him through a roof. Jesus then calls Levi, a tax collector, to follow him, explains why he associates with sinners, and responds to questions about fasting through the illustrations of the bridegroom, the garment and the wineskins.
+
+**Reflections & Teachings:**
+1. (vv. 12 & 20) Faith demonstrated throuygh action and submission to Gods will --> The man demonstrates both confidence in Jesus' power and submission to his will. He does not question whether Jesus is capable of healing him, nor does he demand that Jesus do so. This connects directly with not putting God to the test, genuine faith is believing that God is capable of doing something while trusting his judgment about whether to do it.
+
+2. (v. 16) Spending time alone with God --> Notice the word often this wasnt just an occasional thing. Jesus continued to prioritize communication and a relationship with the Father, likewise we shuld make prayer a priority rather than something we do only when circumstances allows it.
+
+3. (vv. 31-32) The sick need a doctor --> Jesus is explaining that associatingwith sinners isnt contrary to his mission, its central to it.
+
+4. (vv. 34-35) The bridgegroom and fasting --> Jesus identifies himself as the bridegroom, and his presence among the disciples is compared to the joyful occasion of a wedding. Fasting was often associated with mourning and seeking God so it would be inappropriate to impose that kind of fasting during such a celebratory occasion.
+
+5. (vv. 36-39) The parable of the garment and wineskins --> Both illustrations communicate the same message and that is that Jesus has brought something new that cant be fitted into the existing religious framework. In the context, the Pharisees were questioning why Jesus' disciples did not follow the same fasting practices as their own disciples. Jesus is explaining that his arrival has fundamentally changed the circumstances. This also points toward the broader reality of the new covenant that Jesus would establish.
