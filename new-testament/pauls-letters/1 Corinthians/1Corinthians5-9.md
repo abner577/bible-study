@@ -39,11 +39,11 @@ Paul addresses lawsuits among believers, rebuking the Corinthians for their inab
 *v. 19-20 You are not your own* --> Our obedience isnt an attempt to repay Christ, but a response of gratitude for what He has already accomplished for us.
 
 ## 1 Corinthians 7
-Concession = A permission or allowance granted becauseof human weakness or limitations.
+Concession = A permission or allowance granted because of human weakness or limitations.
 
-Paul addresses marriage, singleness, sexual relations within marriage, divorce and marriages between believers and unbelievers. He encourages Christians to remain faithful to God regardless of their circumstances, while explaining the practical advantages of remaining unmarried. Throughout the chapter, Paul distinguishes between commands, personal advice and recommendations based on the circumstances of the time.
+Paul addresses marriage, singleness, sexual relations within marriage, divorce and marriages between believers and unbelievers. Throughout the chapter, Paul distinguishes between commands, personal advice and recommendations based on the circumstances of the time.
 
-Paul advises against marriage, but Scripture consistently presents amrriage as something good and established by God. Hes not saying its a sin, hes just advises against it and explain how theres 2 legitimate ways to live, his preference for singleness is primarily practical.
+Paul advises against marriage, but Scripture consistently presents marriage as something good and established by God. Hes not saying its a sin, hes just advises against it and explain how theres 2 legitimate ways to live.
 
 **1. Concerning married life (v. 1-9)**
 Paul emphasizes the mutual responsibilities of husbands and wives. Neither spouse should approach marriage exclusively according to their own desires. Both should care for the needs of the other. Paul makes this responsibility completely reciprocal. Neither side has greater authority.
@@ -58,7 +58,7 @@ We must distinguish between choosing to marry an unbeliever and becoming a belie
 *(v. 14) The unbeliebing spouse being sanctified* --> Sanctification in this context doesnt mean salvation. Paul is explaining that the marriage isnt spiritually contaminated or invalidated because one spouse is an unbeliever. And the same principle applies to their children.
 
 **3. Remaining in the situation in which God called you (v. 17-24)**
-- Paul isnt telling Christians they must remain in the exact same circumstances for the rest of their lives. In fact in verse 21, it demonstrates that Paul isnt saying that circumstances shouldnt change. His point is that you dont need to change your external circumstances in order to begin faithfully serving God. Dont wait. He meets you where you are at. You can being serving God wherever you currently find yourself.
+- Paul isnt telling Christians they must remain in the exact same circumstances for the rest of their lives. In fact in verse 21, it demonstrates that Paul isnt saying that circumstances shouldnt change. His point is that you dont need to change your external circumstances in order to begin faithfully serving God. Dont wait. He meets you where you are at. You can begin serving God wherever you currently find yourself.
 
 In Verses 22-23 Paul reminds us that we were bought at a price, if we were bought that means we belong to someone else. And that someone else is Christ, our lives belong to Him, rather than to ourselves or other human beings.
 
@@ -67,3 +67,18 @@ In Verses 22-23 Paul reminds us that we were bought at a price, if we were bough
 - When Paul explains the advantages of singleness in verses 32–35, he is not suggesting that married Christians are less faithful to God. Rather, married Christians have legitimate responsibilities toward their spouses that unmarried Christians do not have. Caring for your spouse can itself be an act of serving God. However, an unmarried person may have greater flexibility, time and fewer competing responsibilities when dedicating themselves to ministry.
 
 - Verse 35 ultimately clarified Pauls intentions tho: Hes giving this advice for their benefit, not to restrict them, but to encourage undivided devotion to the Lord.
+
+## 1 Corinthians 8
+Paul addresses whether Christians should eat food that has been sacrificed to idols. He explains that although believers understand that idols are not true gods, not everyone possesses the same spiritual understanding or strength of conscience. Therefore, Christians should prioritize love and the spiritual well-being of others over exercising their personal freedom.
+
+What was food sacrificed to idols?
+- In ancient Corinth, sacrificing animals to pagan gods was a common religious practice. Typically, part of the animal would be offered to the deity, while the remaining meat could be consumed during religious gatherings, distributed to others. This created a dilemma for Christians living in Corinth. They could encounter meat that had previously been sacrificed to an idol even without personally participating in pagan worship. The question being answered is whether eating that meat was itself a sinful act.
+
+- In verses 4-6, Paul establishes that idols arent real gods therefore the meat itself doesnt acquire some inherent spiritual impurity siply because someone previously offered it to an idol. Additionally, Paul takes into account the Gentiles religious background. In verse 7 it explains that some believers were so accustomed to idols that eating sacrified food still carried religious significance for them. Doing so could violate their conscience and potentially draw them back to their former practices. This again touches on personal convictions.
+
+**1. (v. 1-3)**
+- Knowledge puffs up (our ego) making us believe we are intellectually or spiritually superior to others, while love genuienly builds up the people around is. Spiritual maturity is demonstrated not only by what we know, but by how lovingly we apply that knowledge.
+
+**2. Causing others to symble (v. 9-13)**
+- Example of drinking a beer around someone recovering from alcoholism is a very good modern application of this passage. There may be nothing inherently sinful about having a beer without becoming intoxicated. However, if you know that doing so could encourage another person to return to a destructive habit, love should lead you to voluntarily refrain.
+- Verses 11-12 are really good because Paul reminds us that this brother or sister is someone for whom Christ died. If Christ was willing to sacrifice His lide for them, why cant we be willing to sacrifice something so simple for their spiritualy well-being?

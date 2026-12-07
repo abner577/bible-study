@@ -75,7 +75,7 @@ Wineskin = Ancient container made from animal hide used to store and transport l
 Jesus performs the miraculous catch of fish and calls Simon Peter, James and John to follow him, before healing a man with leprosy and forgiving and healing a paralyzed man whose friends lower him through a roof. Jesus then calls Levi, a tax collector, to follow him, explains why he associates with sinners, and responds to questions about fasting through the illustrations of the bridegroom, the garment and the wineskins.
 
 **Reflections & Teachings:**
-1. (vv. 12 & 20) Faith demonstrated throuygh action and submission to Gods will --> The man demonstrates both confidence in Jesus' power and submission to his will. He does not question whether Jesus is capable of healing him, nor does he demand that Jesus do so. This connects directly with not putting God to the test, genuine faith is believing that God is capable of doing something while trusting his judgment about whether to do it.
+1. (vv. 12 & 20) Faith demonstrated through action and submission to Gods will --> The man demonstrates both confidence in Jesus' power and submission to his will. He does not question whether Jesus is capable of healing him, nor does he demand that Jesus do so. This connects directly with not putting God to the test, genuine faith is believing that God is capable of doing something while trusting his judgment about whether to do it.
 
 2. (v. 16) Spending time alone with God --> Notice the word often this wasnt just an occasional thing. Jesus continued to prioritize communication and a relationship with the Father, likewise we shuld make prayer a priority rather than something we do only when circumstances allows it.
 
@@ -84,3 +84,25 @@ Jesus performs the miraculous catch of fish and calls Simon Peter, James and Joh
 4. (vv. 34-35) The bridgegroom and fasting --> Jesus identifies himself as the bridegroom, and his presence among the disciples is compared to the joyful occasion of a wedding. Fasting was often associated with mourning and seeking God so it would be inappropriate to impose that kind of fasting during such a celebratory occasion.
 
 5. (vv. 36-39) The parable of the garment and wineskins --> Both illustrations communicate the same message and that is that Jesus has brought something new that cant be fitted into the existing religious framework. In the context, the Pharisees were questioning why Jesus' disciples did not follow the same fasting practices as their own disciples. Jesus is explaining that his arrival has fundamentally changed the circumstances. This also points toward the broader reality of the new covenant that Jesus would establish.
+
+## Luke 6
+Jesus establishes his authority as Lord of the Sabbath, heals a man with a shriveled hand despite opposition from the Pharisees, and spends an entire night praying before choosing his twelve apostles. He then delivers the Sermon on the Plain, teaching about blessings and woes, loving enemies, judging others, recognizing people by their fruit, and building our lives upon the foundation of his teachings.
+
+**Reflections and key teachings**
+1. *(v. 7-10) Recognizing the magnitude of Jesus authority* --> When repeatedly reading about Jesus' miracles, it is easy to become accustomed to them and overlook their significance. Jesus simply commands the man to stretch out his hand, and it is completely restored. No physical touch is necessary. This makes his sacrifice even more significant. Jesus possessed immense authority, he has  complete authority over everyones bodies and can do ANYTHING, yet willingly submitted himself to suffering and death.
+
+2. *(v. 9) Doing good on the Sabbath* --> The Pharisees had become so concerned with their interpretation of Sabbath restrictions that they were overlooking mercy and compassion. Became so obsessed w the law they forgot the purpose of it in the first place.
+
+3. *(v. 12) Spending the night in prayer* --> Spends the ENTIRE NIGHT in prayer, immediately after spending the night praying, Jesus chooses his twelve apostles. Before making such a significant decision in his ministry, Jesus dedicates so much time to communion with the Father.
+
+4. *Blessings and woes (vv. 20-26)* --> Theres a difference between Lukes and Matthew account of the Beatitudes. In Luke, Jesus is directly talking to his disciples and is talking about actual material pverty and hes comfortng those who follow him despite experiencing hardship in this world. Conversely, the warnings are directed toward people whose satisfaction and comfort are found entirely in this present world.
+
+5. *(vv. 27-36) Loving your enemies* --> Christians are fundamentally different from the world, there SHOULD be something different about us and our actions. We are called to represent Jesus and demonstrate self-sacrifice. WE are called to reflect Gods character even when doing so contradicts what the world considers "natural" or "normal". Our actions should be recognizably different than those still in the world. If they arent then I call you to reflect.
+
+6. *(vv. 39-40) The blind leading the blind* --> The two verses therefore connect: if you follow a spiritually blind teacher, you risk developing that same spiritual blindness. If you genuinely follow Jesus, however, you should increasingly resemble him in your character and conduct.
+
+7. *(vv. 43-45) A tree and its fruit* --> Our actions are outward expressions of our inward spiritual condition. The solution to producing bad fruit is not simply changing our outward behavior while leaving our hearts unchanged. Genuine spiritual transformation begins internally and manifests itself externally.
+
+What does it mean that the mouth speaks what the heart is full of? Yes, this includes our language and how we speak about other people, but it goes deeper than simply watching the words you say. If we continually speak with hatred, bitterness, jealousy, arrogance or hostility, those things may reveal what we have allowed to accumulate within our hearts. 
+
+8. *(vv. 46-49) The wise and foolish builders* --> “Why do you call me, ‘Lord, Lord,’ and do not do what I say?” --> Both builders represent people who hear Jesus teachings, their different is whether they put that knowledge into practice. Also about the flood, it says WHEN the flood comes not IF the flood will come. This world will bring trials and tribulations and they will reveal what we have as our foundation.
