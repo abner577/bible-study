@@ -13,3 +13,19 @@ Jesus heals a Roman centurion's servant after being amazed by his faith and rais
 
 5. (vv. 36-50 Jesus anointed by a sinful woman) --> The parable of the two debtors (vv. 41-43) The woman is the one who owes more, the moneylender is Gods grace, and the pharisee is the one who owes less. The woman recognizes the magnitude of her sin and constantly demonstrated immense gratitude and love toward Jesus. On the other hand, the Pharisee failed to recognize the extent of his own need for forgiveness.
 
+## Luke 8
+Jesus travels from town to town proclaiming the kingdom of God, accompanied by his twelve disciples and several women who support his ministry, teaches the parables of the sower and the lamp, and explains who constitutes his true family. He then calms a storm, casts a legion of demons out of a man in the region of the Gerasenes, heals a woman who had been bleeding for twelve years, and raises Jairus's daughter from the dead.
+
+**Reflections and teachings**
+
+1. Why does Jesus give different instructions after performing miracles?
+- This is an interesting observation because all three encounters demonstrate Jesus' authority, yet he gives each person a different instruction. Jesus does not approach every situation in exactly the same way.
+
+2. Our family in Christ (v.21) --> Jesus establishes that belonging to his spiritual family is not determined by biological relationships but by hearing God's Word and putting it into practice. Notice that he emphasizes both hearing and obedience. This connects directly with the parable of the wise and foolish builders in Luke 6, where Jesus distinguishes between those who merely hear his teachings and those who live by them
+
+3. The recurring emphasis on faith (vv. 25, 48, 50) --> This shows that this concept of being saved by faith and not works is literally all throughout the gospels it wasnt only revealed in Romans when Paul does a deep dive into it. It was being said all along.
+
+4. Jesus authority over demons (vv. 26-33) --> The demons recognize Jesus divine identity and authoirty even when many people dont. There is also a cool distinction between mere intellectucal belief and geniine faith. The demons know who Jesus is and recognize his power but dont love him or willingly follow him.
+
+5. The parable of the lamp on a stand (vv. 16-18) --> when we compare it with Matthew 5:14–16, where Jesus explicitly describes his followers as the light of the world. We should not conceal our faith but allow it to become visible through our actions, love, joy and willingness to proclaim the gospel—not to glorify ourselves, but to glorify God. 
+When Jesus says that whoever has will be given more, he is primarily referring to spiritual understanding. Those who genuinely receive God's Word, meditate upon it and put it into practice will grow in their understanding of spiritual truth. Conversely, those who hear God's Word but disregard it or fail to take it to heart risk losing even the understanding they think they possess. Notice that Jesus emphasizes how we listen, not simply whether we listen

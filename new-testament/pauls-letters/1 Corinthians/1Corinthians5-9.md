@@ -74,11 +74,35 @@ Paul addresses whether Christians should eat food that has been sacrificed to id
 What was food sacrificed to idols?
 - In ancient Corinth, sacrificing animals to pagan gods was a common religious practice. Typically, part of the animal would be offered to the deity, while the remaining meat could be consumed during religious gatherings, distributed to others. This created a dilemma for Christians living in Corinth. They could encounter meat that had previously been sacrificed to an idol even without personally participating in pagan worship. The question being answered is whether eating that meat was itself a sinful act.
 
-- In verses 4-6, Paul establishes that idols arent real gods therefore the meat itself doesnt acquire some inherent spiritual impurity siply because someone previously offered it to an idol. Additionally, Paul takes into account the Gentiles religious background. In verse 7 it explains that some believers were so accustomed to idols that eating sacrified food still carried religious significance for them. Doing so could violate their conscience and potentially draw them back to their former practices. This again touches on personal convictions.
+- In verses 4-6, Paul establishes that idols arent real gods therefore the meat itself doesnt acquire some inherent spiritual impurity simply because someone previously offered it to an idol. Additionally, Paul takes into account the Gentiles religious background. In verse 7 it explains that some believers were so accustomed to idols that eating sacrified food still carried religious significance for them. Doing so could violate their conscience and potentially draw them back to their former practices. This again touches on personal convictions.
 
 **1. (v. 1-3)**
 - Knowledge puffs up (our ego) making us believe we are intellectually or spiritually superior to others, while love genuienly builds up the people around is. Spiritual maturity is demonstrated not only by what we know, but by how lovingly we apply that knowledge.
 
-**2. Causing others to symble (v. 9-13)**
+**2. Causing others to stumble (v. 9-13)**
 - Example of drinking a beer around someone recovering from alcoholism is a very good modern application of this passage. There may be nothing inherently sinful about having a beer without becoming intoxicated. However, if you know that doing so could encourage another person to return to a destructive habit, love should lead you to voluntarily refrain.
 - Verses 11-12 are really good because Paul reminds us that this brother or sister is someone for whom Christ died. If Christ was willing to sacrifice His lide for them, why cant we be willing to sacrifice something so simple for their spiritualy well-being?
+
+## 1 Corinthians 9
+Paul establishes his rights as an apostle, including his right to receive financial and material support for preaching the gospel. However, he explains that he willingly sacrifices these rights to avoid placing any obstacles in the way of the gospel. He then emphasizes the importance of adapting to others to bring them to Christ and exercising self-discipline.
+
+**1. Pauls rights as an apostle (vv. 1-14)**
+- Paul is establishing that those who dedicate their lives to preaching the gospel have a legitimate right to receive material support from those they serve. His examples of the soldier, the vineyard worker and the shepherd all communicate the same principle: someone who dedicates their labor to something should be able to benefit from that labor.
+
+- In verse 12 Paul explains that despite having these rights he willingly chooses not to exercise them if doing so could hinder the gospel, this builds on the point made in chapter 8. He encourages believers to surrender their personal freedoms for the spiritual well-being of others. Surrender your comfortability surrender your time, etc.
+
+**2. Pauls boast and obligation to preach (vv. 15-18)**
+- Paul explains that simply preaching the gospel isnt something he can boast about because he has been entrusted with that responsibility by God, its his calling and obligation. But Paul voluntarily surrenders his right to compensation and that is something he can boast about and it isnt prideful boasting but instead its that he takes joy in being able to offer the gospel freely.
+
+**3. Becoming all things to all people (vv. 19-23)**
+- Meet people where they are at, be willing to surrender your preferences and accomodate for as many people as possible.
+
+**4. The need for self-disciple (vv. 24-27)**
+Paul's analogy of an athlete is particularly powerful because an athlete does not become successful accidentally. Their preparation, discipline, sacrifices and daily decisions are all directed toward a particular goal.
+
+- This reminds me of the idea of living every day as though it were your last because tomorrow isnt promised. And it really talks to the urgency of Pauls teaching:
+James 4:14 (NIV)
+Why, you do not even know what will happen tomorrow.
+
+Ephesians 5:15–16 (NIV)
+Be very careful, then, how you live—not as unwise but as wise, making the most of every opportunity, because the days are evil.
