@@ -31,7 +31,7 @@ Jesus travels from town to town proclaiming the kingdom of God, accompanied by h
 When Jesus says that whoever has will be given more, he is primarily referring to spiritual understanding. Those who genuinely receive God's Word, meditate upon it and put it into practice will grow in their understanding of spiritual truth. Conversely, those who hear God's Word but disregard it or fail to take it to heart risk losing even the understanding they think they possess.
 
 ## Luke 9
-Jesus sends out the twelve apostles to proclaim the kingdom of God and heal the sick, feeds the five thousand, is identified by Peter as God's Messiah, predicts his death and teaches about the cost of discipleship. Jesus is then transfigured before Peter, James and John alongside Moses and Elijah, heals a demon-possessed boy, teaches about humility, and begins his journey toward Jerusalem, emphasizing the commitment required to follow him.
+Jesus sends out the twelve apostles to proclaim the kingdom of God and heal the sick, feeds the five thousand, predicts his death and teaches about the cost of discipleship. Jesus is then transfigured before Peter, James and John alongside Moses and Elijah, heals a demon-possessed boy, teaches about humility, and begins his journey toward Jerusalem, emphasizing the commitment required to follow him.
 
 **Reflections and key teachings**
 1. Depending on God in uncertainty (vv. 1-6) --> By instructing the apostles to travel without provisions, Jesus was teaching them to depend upon God rather than their own resources. We will encounter situations where we cannot see how everything will work out, but our inability to see the solution does not mean God is incapable of providing one.
@@ -46,4 +46,26 @@ Jesus sends out the twelve apostles to proclaim the kingdom of God and heal the 
 
 6. The cost of following Jesus (vv. 57-62) --> Jesus challenges three obstacles to genuine discipleship: The expectation of comfort, competing priorities, and hesitation to fully commit. 
 - First he says that the Son of Man has no place to lay his head (expectation of comfort), Second it talks about competing priorities, these individuals express a willingness to follow Jesus, but they place other commitments ahead of his calling. 
-- Thirdly, the hand to the plow A person plowing a field needs to keep looking forward to maintain a straight furrow. Continually looking backward would cause them to lose their direction and compromise their work. Spiritually, Jesus is describing someone who begins following him but remains divided in their commitment, continually looking back toward the life they were called to leave behind.
+- Thirdly, the hand to the plow A person plowing a field needs to keep looking forward to maintain a straight harvest. Continually looking backward would cause them to lose their direction. Spiritually, Jesus is describing someone who begins following him but remains divided in their commitment, continually looking back toward the life they were called to leave behind.
+
+## Luke 10
+Jesus sends out seventy-two disciples in pairs to proclaim the kingdom of God, warns the unrepentant towns of coming judgment, and reminds the disciples upon their return that their greatest reason for rejoicing is their salvation. Jesus then teaches the parable of the Good Samaritan in response to an expert in the law and visits Martha and Mary, emphasizing the importance of prioritizing his teachings over worldly distractions.
+
+**Reflections and key teachings**
+1. Lambs among wolves (v. 3) --> Jesus never promises that following him will be easy of free from opposition. And he sends us out as lambs, we arent called to adopt the hateful characteristics of those who oppose us.
+
+2. Wiping the dust off their feet (v. 11) --> This is a symbolic act against those who rejected Gods message. It demonstrated that the disciples had fulfilled their responsibility of proclaiming the gospel and that the people were now accountable for their response, it wasnt on the disciples shoulders anymore, we dont need to bear those burdens.
+
+3. Are some people judged more hasrshly than other (vv. 13-15) --> Yes this passage strongly supports this. The people of Chorazin and Bethsaida had received greater revelation and greater opporunities to recognize the truth making their rejection of it more serious.
+- Luke 12:47–48: Jesus distinguishes between servants who knew their master's will and those who did not, describing different degrees of punishment.
+- Romans 2:12–16: Paul explains how God judges those who received the law and those who did not, while also addressing the role of conscience.
+- James 3:1: James warns that those who teach will be judged more strictly.
+The underlying principle is that greater knowledge and spiritual privilege bring greater accountability. Someone who knowingly rejects God's truth is not necessarily judged in the same manner as someone who received significantly less exposure to it. God perfectly understands each person's circumstances and He takes these distinctions into account.
+
+4. Rejoicing in our salvation (v. 20) --> We should rejoice in knowning God, not merely what we receive from Him.
+
+5. Appreciating our spiritual privileges (vv. 23-24) --> Many prophets and kings spent their lives anticipating the coming of the Messiah. The disciples had the extraordinary privilege of seeing Jesus. In the same manner, many people wished they were in a positionlike us we have access to the complete Scripture countless educational resources, etc. 
+
+6. The Good Samaritan (vv. 25-37) --> The expert in the law asks Jesus who qualifies as his neighbor, seemingly attempting to establish the boundaries of whom he is obligated to love. Jesus reverses the question. Instead of establishing who qualifies as our neighbor, he teaches us how to be a neighbor to others. Loving our neighbor therefore extends beyond our friends, families, communities and even those who share our beliefs. Furthermore, the Samaritan demonstrates his love through tangible sacrifice.
+
+7. Martha and Mary (vv. 38-42) --> There is also an important practical lesson here: we can become so occupied with doing things for God that we neglect spending time with God. Serving, working, studying and fulfilling our responsibilities are all valuable, but none should displace Christ from the center of our lives.
