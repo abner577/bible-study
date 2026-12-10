@@ -14,7 +14,7 @@ Jesus heals a Roman centurion's servant after being amazed by his faith and rais
 5. (vv. 36-50 Jesus anointed by a sinful woman) --> The parable of the two debtors (vv. 41-43) The woman is the one who owes more, the moneylender is Gods grace, and the pharisee is the one who owes less. The woman recognizes the magnitude of her sin and constantly demonstrated immense gratitude and love toward Jesus. On the other hand, the Pharisee failed to recognize the extent of his own need for forgiveness.
 
 ## Luke 8
-Jesus travels from town to town proclaiming the kingdom of God, accompanied by his twelve disciples and several women who support his ministry, teaches the parables of the sower and the lamp, and explains who constitutes his true family. He then calms a storm, casts a legion of demons out of a man in the region of the Gerasenes, heals a woman who had been bleeding for twelve years, and raises Jairus's daughter from the dead.
+Jesus travels from town to town proclaiming the kingdom of God, accompanied by his twelve disciples and several women who support his ministry, teaches the parables of the sower and the lamp. He then calms a storm, casts a legion of demons out of a man in the region of the Gerasenes, heals a woman who had been bleeding for twelve years, and raises Jairus's daughter from the dead.
 
 **Reflections and teachings**
 
@@ -27,5 +27,23 @@ Jesus travels from town to town proclaiming the kingdom of God, accompanied by h
 
 4. Jesus authority over demons (vv. 26-33) --> The demons recognize Jesus divine identity and authoirty even when many people dont. There is also a cool distinction between mere intellectucal belief and geniine faith. The demons know who Jesus is and recognize his power but dont love him or willingly follow him.
 
-5. The parable of the lamp on a stand (vv. 16-18) --> when we compare it with Matthew 5:14–16, where Jesus explicitly describes his followers as the light of the world. We should not conceal our faith but allow it to become visible through our actions, love, joy and willingness to proclaim the gospel—not to glorify ourselves, but to glorify God. 
-When Jesus says that whoever has will be given more, he is primarily referring to spiritual understanding. Those who genuinely receive God's Word, meditate upon it and put it into practice will grow in their understanding of spiritual truth. Conversely, those who hear God's Word but disregard it or fail to take it to heart risk losing even the understanding they think they possess. Notice that Jesus emphasizes how we listen, not simply whether we listen
+5. The parable of the lamp on a stand (vv. 16-18) --> when we compare it with Matthew 5:14–16, where Jesus explicitly describes his followers as the light of the world. We should not conceal our faith but allow it to become visible through our actions, love, joy and willingness to proclaim the gospel.
+When Jesus says that whoever has will be given more, he is primarily referring to spiritual understanding. Those who genuinely receive God's Word, meditate upon it and put it into practice will grow in their understanding of spiritual truth. Conversely, those who hear God's Word but disregard it or fail to take it to heart risk losing even the understanding they think they possess.
+
+## Luke 9
+Jesus sends out the twelve apostles to proclaim the kingdom of God and heal the sick, feeds the five thousand, is identified by Peter as God's Messiah, predicts his death and teaches about the cost of discipleship. Jesus is then transfigured before Peter, James and John alongside Moses and Elijah, heals a demon-possessed boy, teaches about humility, and begins his journey toward Jerusalem, emphasizing the commitment required to follow him.
+
+**Reflections and key teachings**
+1. Depending on God in uncertainty (vv. 1-6) --> By instructing the apostles to travel without provisions, Jesus was teaching them to depend upon God rather than their own resources. We will encounter situations where we cannot see how everything will work out, but our inability to see the solution does not mean God is incapable of providing one.
+
+2. Always responding with Love no matter the circumstance (vv. 10-11) --> Scripture establishes that they intended to withdraw from the crowds. Nevertheless, when the crowds followed, Jesus welcomed them with compassion. Similarly, our circumstances should not dictate our character. We should not allow inconvenience or a bad mood to prevent us from demonstrating Christ's love toward others.
+
+3. Taking up ur cross daily (v. 23) --> It means willingly accepting the cost of obedience to Christ, also notice how it says DAILY. Following Jesus isnt a one-time decision but a continual commitment, everyday we encounter situations where we must choose between satisfying our own desires and honoring God.
+
+4. Losing your life to save it (vv. 24-26) --> Jesus presents a paradox: those who prioritize preserving their earthly lives above following him ultimately lose what matters eternally, while those willing to surrender their lives for him receive true life.
+
+5. God working beyond our understanding (vv. 44-45) --> We cant fully comprehend Gods providence or know everything he accomplishes beyond what we can immediately see. Our inability to understand what God is doing does not mean that he is not working. Sometimes we understand his purposes afterward.
+
+6. The cost of following Jesus (vv. 57-62) --> Jesus challenges three obstacles to genuine discipleship: The expectation of comfort, competing priorities, and hesitation to fully commit. 
+- First he says that the Son of Man has no place to lay his head (expectation of comfort), Second it talks about competing priorities, these individuals express a willingness to follow Jesus, but they place other commitments ahead of his calling. 
+- Thirdly, the hand to the plow A person plowing a field needs to keep looking forward to maintain a straight furrow. Continually looking backward would cause them to lose their direction and compromise their work. Spiritually, Jesus is describing someone who begins following him but remains divided in their commitment, continually looking back toward the life they were called to leave behind.
