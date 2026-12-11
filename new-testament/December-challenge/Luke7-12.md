@@ -52,7 +52,7 @@ Jesus sends out the twelve apostles to proclaim the kingdom of God and heal the 
 Jesus sends out seventy-two disciples in pairs to proclaim the kingdom of God, warns the unrepentant towns of coming judgment, and reminds the disciples upon their return that their greatest reason for rejoicing is their salvation. Jesus then teaches the parable of the Good Samaritan in response to an expert in the law and visits Martha and Mary, emphasizing the importance of prioritizing his teachings over worldly distractions.
 
 **Reflections and key teachings**
-1. Lambs among wolves (v. 3) --> Jesus never promises that following him will be easy of free from opposition. And he sends us out as lambs, we arent called to adopt the hateful characteristics of those who oppose us.
+1. Lambs among wolves (v. 3) --> Jesus never promises that following him will be easy or free from opposition. And he sends us out as lambs, we arent called to adopt the hateful characteristics of those who oppose us.
 
 2. Wiping the dust off their feet (v. 11) --> This is a symbolic act against those who rejected Gods message. It demonstrated that the disciples had fulfilled their responsibility of proclaiming the gospel and that the people were now accountable for their response, it wasnt on the disciples shoulders anymore, we dont need to bear those burdens.
 
@@ -64,8 +64,41 @@ The underlying principle is that greater knowledge and spiritual privilege bring
 
 4. Rejoicing in our salvation (v. 20) --> We should rejoice in knowning God, not merely what we receive from Him.
 
-5. Appreciating our spiritual privileges (vv. 23-24) --> Many prophets and kings spent their lives anticipating the coming of the Messiah. The disciples had the extraordinary privilege of seeing Jesus. In the same manner, many people wished they were in a positionlike us we have access to the complete Scripture countless educational resources, etc. 
+5. Appreciating our spiritual privileges (vv. 23-24) --> Many prophets and kings spent their lives anticipating the coming of the Messiah. The disciples had the extraordinary privilege of seeing Jesus. In the same manner, many people wished they were in a position like us we have access to the complete Scripture countless educational resources, etc. 
 
 6. The Good Samaritan (vv. 25-37) --> The expert in the law asks Jesus who qualifies as his neighbor, seemingly attempting to establish the boundaries of whom he is obligated to love. Jesus reverses the question. Instead of establishing who qualifies as our neighbor, he teaches us how to be a neighbor to others. Loving our neighbor therefore extends beyond our friends, families, communities and even those who share our beliefs. Furthermore, the Samaritan demonstrates his love through tangible sacrifice.
 
 7. Martha and Mary (vv. 38-42) --> There is also an important practical lesson here: we can become so occupied with doing things for God that we neglect spending time with God. Serving, working, studying and fulfilling our responsibilities are all valuable, but none should displace Christ from the center of our lives.
+
+## Luke 11
+Jesus teaches his disciples how to pray through the Lord's Prayer, emphasizes persistence in prayer and the goodness of the Father, responds to accusations that he drives out demons through Beelzebul, and addresses the wickedness of a generation demanding signs. He then teaches about the eye being the lamp of the body and rebukes the Pharisees and experts in the law for their hypocrisy.
+
+**Reflections and key teachings**
+1. Ask, seek, and knock (vv. 9-13) --> Jesus is not promising to fulfill every personal request exactly as we desire but you should stay determined in your prayer and be bold in them. Then, Jesus is arguing that if imperfect, sinful human beings are capable of giving good things to their children, how much more can we trust the goodness of our perfect heavenly Father?
+
+2. The strong man and the returning impure spirit (vv. 21-26)
+- The strong man = Satan, the strong mans posessions = Those under Satans power, the stronger man = Jesus
+
+*The returning impure spirit* --> Jesus is speaking about the reality of demonic activity, but he is also using it to communicate a broader spiritual lesson. The lesson is that removing evil from our lives isnt the same as surrendering our lives to God. Someone can temporarily abandon sinful habits without experiencing genuine spiritual transformation.
+
+3. The sign of Jonah (vv. 29-32) --> The people were demanding further signs despite already witnessing Jesus' works and hearing his teachings. 
+Jonah: God sent Jonah to proclaim a warning of judgment to Nineveh, a notoriously wicked Gentile city. Despite their wickedness, the people listened to Jonah and repented (Jonah 3).
+Solomon: The Queen of Sheba traveled a considerable distance to hear Solomon's wisdom because she recognized its extraordinary nature (1 Kings 10).
+
+Jesus is contrasting their responses with that of his own generation. The Ninevites responded to Jonah, and the Queen of Sheba sought Solomon's wisdom, yet the people standing before Jesus were rejecting someone far greater than either of them.
+
+4. The eye as the lamp of the body (vv. 33-36) --> Practical application of being careful with what we expose ourselves to makes sense. But Jesus message is talking about how our eye represents our spiritual perception (how we recognize and receive Gods truth).
+- A healthy eye is one that allows light to enter, an unhealthy eye represents distorted spiritual perception, which prevents someone from recognizing the truth even when its directly in from of them. --> This explains and is representative of the people he was talking to: The problem wasnt that Jesus had failed to provide sufficient light; the problem was that the people were unwilling to receive it.
+
+- Verse 35 --> Jesus warns us to examine whether what we believe to be light is actually darkness, someone can sincerely believe they are spiritually righteous while being spiritually blind, which is exactly what the Pharisees were.
+
+5. Who were the experts of the law (vv. 45-52) 
+- The experts in the law were individuals who specialized in studying and teaching the Mosaic Law. Since most people did not have the same access to Scripture, these experts held considerable influence over people's understanding of God and their religious responsibilities.
+
+Jesus identifies three major problems with these experts:
+
+    1. Burdening people (v. 46). They imposed demanding religious requirements on others without helping them fulfill those requirements.
+
+    2. Rejecting God's messengers (vv. 47–51). Throughout the Old Testament, God sent prophets to correct Israel and call its people to repentance, but many of these prophets were persecuted or killed. Jesus accuses the religious leaders of continuing that pattern. They honored deceased prophets by building their tombs while rejecting God's messengers in their own generation.
+
+    3. Taking away the key to knowledge (v. 52). Their responsibility was to help people understand God's Word and draw closer to him. Instead, their hypocrisy, distorted interpretations of Jesus and became obstacles preventing people from following Jesus.

@@ -22,7 +22,7 @@ Paul addresses two issues concerning worship within the Corinthian church. First
 
 **1. Covering the head in worship (vv. 2-16)**
 Paul establishes three relationships in verse 3:
-- The head of every man is Christ, the head of the woman is man, the head of Christ is God --> Additionally, head coverings were significant because in 1st-century Corinth clothing, hairstyles, and head coverings communicated much about a persons identity. For women, particularly married women, wearing a head covering could communicate modesty, respectability and marital commitment. Removing it publicly could communicate something inappropriate according to the cultural standards of the time. Paul appears to be addressing how these cultural symbols were being used during Christian worship
+- The head of every man is Christ, the head of the woman is man, the head of Christ is God --> Additionally, head coverings were significant because in 1st-century Corinth clothing, hairstyles, and head coverings communicated much about a persons identity. For women, particularly married women, wearing a head covering could communicate modesty. Removing it publicly could communicate something inappropriate according to the cultural standards of the time. Paul is addressing how these cultural symbols were being used during Christian worship
 
 Does this apply to Christians today?
 There are two major interpretations:
@@ -30,11 +30,25 @@ There are two major interpretations:
 - Universal instruction: Because Paul appeals to creation, angels and the practices of other churches, Christians should continue observing literal head coverings during worship.
 
 **2. Correcting an abuse of the Lord`s Supper (vv. 17-34)**
-- The Lords Supper = Communion, the breaking of bread and drinking from the cup in rememberance of Christ sacrifice. However, in the early church, the Lord's Supper was often observed in connection with a larger communal meal, rather than exclusively through the small portion of bread and wine or grape juice that we receive in many churches today. The Corinthians were therefore gathering to share an actual meal that incorporated the remembrance of Christ's sacrifice. Instead of sharing it in unity, however, some were treating it as their own private dinner.
+- The Lords Supper = Communion, the breaking of bread and drinking from the cup in rememberance of Christ sacrifice. However, in the early church, the Lord's Supper was often observed in connection with a larger communal meal, rather than exclusively through the small portion of bread and wine or grape juice that we receive today. The Corinthians were therefore gathering to share an actual meal that incorporated the remembrance of Christ's sacrifice. Instead of sharing it in unity, however, some were treating it as their own private dinner.
 
 *Humiliating those who have nothing (v.22)* --> The wealthier members had plenty of food and drink while poorer members were left hungry. Not only were the poorer believers being neglected, but their lower socioeconomic status was being reinforced and exposed within a community where everyone supposedly belonged equally to Christ.
 
-*Examining our heart posture (vv. 27-29)* --> When we are praying, worshipping, taking Communion or anything else we should exmaine why we are doing these things rather than simpl going through the motions. 
+*Examining our heart posture (vv. 27-29)* --> When we are praying, worshipping, taking Communion or anything else we should exmaine why we are doing these things rather than simply going through the motions. 
 
 **3. Eating together and planning ahead (vv. 33-34)**
 - Paul is specifically addressing gatherings involving the Lord's Supper. Paul is saying that the Corinthians should satisfy their personal hunger at home rather than turn the Lord`s Supper into an occasion for selfish indulgence. We shouldnt wait until we are in the middle of temptation to begin thinking how to fight against it. We should plan ahead and intentionally avoid enviornments if we know/think that it will make us more vulnerable to sinning.
+
+## 1 Corinthians 12
+Paul explains that although believers receive different spiritual gifts, all these gifts come from the same Spirit and are given for the common good. He compares the church to a human body, where every member has a different function but contributes to the same purpose. Paul emphasizes unity.
+
+**1. Spiritual gifts (vv. 1-11)**
+- God equips different people with different abilities so that they can serve Him and contribute to the growth of His kingdom. Verse 7 establishes the purpose behind spiritual gifts: "Now to each one the manifestation of the Spirit is given for the common good." --> Spiritual gifts are given to build up the body of Christ.
+
+- God is also so intentional with the way that this happens, the spirit distributes these gifts according to His own determination, we shouldnt envy the gifts of others.
+
+**2. Unity and diversity in the body (vv. 12-20)**
+- Paul uses the human body as an analogy because its ability to function depends upon the diversity of its members, our differences are part of Gods design for it.
+
+**3. Every member is indispensable (vv. 21-26)**
+- Every member is of equal value but Paul goes a step further and says that the members who appear weaker are indispensable and should receive special honor. This challenges our tendency to associate importance with visibility. A pastor preaching in front of hundreds of people may receive more recognition than someone quietly serving behind the scenes, but greater recognition does not necessarily mean greater value before God.
