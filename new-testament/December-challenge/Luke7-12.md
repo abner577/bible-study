@@ -123,3 +123,21 @@ The yeast (vv. 20–21). A small amount of yeast is mixed into a large quantity 
 4. The narrow door and the first being last (vv. 22-30) --> Verses 26-27, some people attempt to justify themselves by explaining that they ate and drank wit him. Nevertheless, Jesus says this isnt sufficient. Earthly status, familiarity and actions dont guarantee salvation. WHAT DOES IS HAVING FAITH IN JESUS CHRIST, THAT HE DIED FOR YOUR SINS AND REPENTANCE (a genuine change)
 
 5. Jesus sorrow over Jerusalem (vv. 34-35) --> We see this contrast between Jesus willingness and Jerusalems unwillingess. The imagery of a hen gathering her chicks beneath her wings communicates protection and a desire to bring those who are vulnerable into safety. Jesus is expressing genuine sorrow over people who reject Him because he wants to be a Father to them and protect them. Jesus does not respond to their rejection with indifference; he expresses grief over their unwillingness to receive him.
+
+## Luke 14
+Jesus eats at the house of a prominent Pharisee teaches about humility inviting those who cannot repay us, before telling the parable of the great banquet. He then addresses the large crowds following him, explaining the cost of discipleship.
+
+**Reflections and key teachings**
+1. Humility and the places of honor (vv. 7-11) --> At formal banquets, seating arrangements reflected a person's social standing, and certain positions were reserved for distinguished guests. Jesus noticed people deliberately choosing these places to elevate their own status. Jesus is teaching us genuine humility, we shouldnt seek recognition or positions of importance (like an important seat at the table) but instead allow God to exalt us according to His will.
+
+2. Serving without expecting repayment (vv. 12-14) --> Love and do good to others without expecting anything in return. Jesus is challening us to extend our generosity beyond relationships where we personally benefit. This can be applied to serving at church. There is nothing inherently wrong with developing friendships or receiving appreciation through serving, but those things should not be our primary motivation.
+- The reference to being repaid at the resurrection of the righteous also reminds us that God recognizes acts of love that good acts that may go unnoticed in this world. We dont need earthly recognition for our actions because thats not what gives them eternal value.
+
+3. The parable of the great banquet (vv. 15-24) --> The people who were originally invited represent, particularly in the immediate context, those among Israel who had received God's promises and had been anticipating the coming of the Messiah but rejected his invitation when he arrived. Their religious heritage gave them a tremendous privilege, but it did not guarantee their participation in God's kingdom. The invitation is subsequently extended to the poor, the crippled, the blind, the lame and eventually those outside the town. This illustrates how God's invitation extends beyond those whom society or religious institutions might consider worthy.
+
+4. The cost of being a disciple (vv. 25-33) --> Jesus is making it clear that being interested in him is not the same as genuinely being his disciple. The word everything is emphasized here. Jesus is not asking for partial surrender or obedience only when it is convenient.
+
+5. Salt losing its saltiness
+There is an important distinction between:
+- A Christian who struggles with sin, experiences doubt and falls short but genuinely desires to follow Christ.
+- Someone who professes faith in Christ but remains unwilling to surrender their life to him.

@@ -21,3 +21,17 @@ If you try to stop doing these habits out of your own volition because you think
 But if you first fall in love with Jesus and you want to naturally stop doing these things because of your love of Jesus and you want to follow him, then it will become more natural to you. It will become much, much easier. 
 
 But the distinction needs to be made, right? If you truly love Jesus, then you will be more naturally inclined to stop doing these things and want to change. If you say you love Jesus, but you have no desire to change, I'd say you meditate on that. You question: Do you really love him? Do you really want to follow him if you keep doing these things? If you don't want to change, I'm not one to judge. I don't know your heart, but just question yourself and really take a look in the mirror. 
+
+---
+
+3. Things to say to people that say: "Yea ill follow God later when im older, ill lock in with Him later, I dont have time right now, insert X type of excuse"
+- Luke 9:59-62 --> Jesus responds by explaining that no one who puts their hand to the plow and looks back is fit for service in the kingdom of God. Following Christ should not be conditional upon accomplishing everything else we want to do first.
+- Hebrews 3:7–8 (NIV) “Today, if you hear his voice, do not harden your hearts.” --> Notice the emphasis on today. Repeatedly ignoring God's calling can lead to the gradual hardening of our hearts.
+
+- James 4:13–14 (NIV) "Why, you do not even know what will happen tomorrow. What is your life? You are a mist that appears for a little while and then vanishes." --> We make plans assuming that we have years ahead of us, but we do not know how much time we actually have.
+
+Proverbs 27:1 (NIV) "Do not boast about tomorrow, for you do not know what a day may bring." --> Tomorrow is not promised.
+
+Ecclesiastes 12:1 (NIV) "Remember your Creator in the days of your youth, before the days of trouble come and the years approach when you will say, “I find no pleasure in them.”" --> This is particularly relevant to people who say they will get serious about God when they are older. Scripture explicitly encourages us to seek God during our youth rather than reserving our relationship with him for the later years of our lives.
+
+The message is that we should not treat our relationship with God as something we will eventually fit into our lives once everything else is taken care of. Christ should be the foundation upon which we build our lives, not something we add after we have finished building them.
