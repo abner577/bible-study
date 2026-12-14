@@ -102,3 +102,24 @@ Jesus identifies three major problems with these experts:
     2. Rejecting God's messengers (vv. 47–51). Throughout the Old Testament, God sent prophets to correct Israel and call its people to repentance, but many of these prophets were persecuted or killed. Jesus accuses the religious leaders of continuing that pattern. They honored deceased prophets by building their tombs while rejecting God's messengers in their own generation.
 
     3. Taking away the key to knowledge (v. 52). Their responsibility was to help people understand God's Word and draw closer to him. Instead, their hypocrisy, distorted interpretations of Jesus and became obstacles preventing people from following Jesus.
+
+## Luke 12
+
+
+## Luke 13
+Indignant = Strong displeasure or unworthy treatment.
+
+Jesus emphasizes the necessity of repentance through various examples, before healing a woman who had been crippled for eighteen years on the Sabbath. He then describes the kingdom of God through the parables of the mustard seed and yeast, teaches about entering through the narrow door, and expresses his sorrow over Jerusalem's continued rejection of God's messengers.
+
+**Relfections and key teachings**
+1. Repent of perish (vv. 1-5) --> What Jesus is saying is that instead of speculating and worrying about the sins of others, redirect your attention toward your own need for repentance. Romans 3:23 (everyone has sinned and fallen short of God`s glory) The following parable of the barren fig tree reinforces this teaching. The additional time given to the tree represents patience and an opportunity to repent and produce fruit.
+
+2. Remaining faithful in prayer (vv. 10–13). Eighteen years is a long time to live with such a condition. This speaks to having perseverance in prayer. Gods timing isnt determined by our expectations, we shouldnt push our understanding and our timing on Gods plan and timing. We should remain faithful even when we dont see results, sometimes it takes decades for these prayers to be answered.
+
+3. The mustard seed and the year (vv. 18-21) --> The mustard seed (vv. 18–19). A small seed is planted and eventually grows into a large plant capable of providing shelter for birds. Jesus is illustrating how the kingdom of God begins from seemingly insignificant beginnings but eventually grows far beyond what people might initially expect.
+
+The yeast (vv. 20–21). A small amount of yeast is mixed into a large quantity of flour. Although the yeast itself becomes virtually invisible, it continues working until its effects spread throughout the entire dough. Much like how the spirit works in us. And it can work both quietly and gradually its influence isnt always visible, but that doesnt mean its inactive.
+
+4. The narrow door and the first being last (vv. 22-30) --> Verses 26-27, some people attempt to justify themselves by explaining that they ate and drank wit him. Nevertheless, Jesus says this isnt sufficient. Earthly status, familiarity and actions dont guarantee salvation. WHAT DOES IS HAVING FAITH IN JESUS CHRIST, THAT HE DIED FOR YOUR SINS AND REPENTANCE (a genuine change)
+
+5. Jesus sorrow over Jerusalem (vv. 34-35) --> We see this contrast between Jesus willingness and Jerusalems unwillingess. The imagery of a hen gathering her chicks beneath her wings communicates protection and a desire to bring those who are vulnerable into safety. Jesus is expressing genuine sorrow over people who reject Him because he wants to be a Father to them and protect them. Jesus does not respond to their rejection with indifference; he expresses grief over their unwillingness to receive him.

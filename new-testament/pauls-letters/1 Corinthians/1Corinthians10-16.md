@@ -52,3 +52,27 @@ Paul explains that although believers receive different spiritual gifts, all the
 
 **3. Every member is indispensable (vv. 21-26)**
 - Every member is of equal value but Paul goes a step further and says that the members who appear weaker are indispensable and should receive special honor. This challenges our tendency to associate importance with visibility. A pastor preaching in front of hundreds of people may receive more recognition than someone quietly serving behind the scenes, but greater recognition does not necessarily mean greater value before God.
+
+## 1 Corinthians 13
+Paul explains that no matter how spiritually gifted someone may be, their actions amount to nothing without love. He describes the characteristics of genuine love and contrasts its eternal nature with the temporary and incomplete nature of spiritual gifts. He concludes by establishing love as the greatest of faith, hope and love.
+
+**1. The importance of love (vv. 1-3)**
+- Paul is challenging us to examine not only what we do, but why we do it. Are we serving because we genuinely love God and others? Or are we serving for selfish reasons? Do we want recognition? Do we want approval? Status? Spiritual superiority?
+- Someone can perform an outwardly selfless action with an inwardly selfish motivation. Genuine Christian service requires more than the action itself.
+
+**2. The characteristics of love (vv. 4-7)**
+- These verses describes how God loves us, Gods character provides the ultimate example of that love. These verses define love as more than just an emotion or feeling but as a way of behaving as well. Patience, humility, and perseverance are all expressions of love.
+
+*"Love keeps no record of wrongs"* --> 
+Psalm 103:12 (NIV): As far as the east is from the west, so far has he removed our transgressions from us.
+
+Hebrews 8:12 (NIV): For I will forgive their wickedness and will remember their sins no more.
+
+- Through his forgiveness, He no longer holds those forgiven sins against us. Additionally in verse 6 it says: "Love does not delight in evil but rejoices with the truth" --> Biblical love isnt simply accepting everything someone does. Genuine love is inseparable from truth and righteousness.
+
+**3. The temporary nature of spiritual gifts (vv. 8-12)**
+- Paul appears to be contrasting our present incomplete experience with the fullness we will experience when Chirst returns. Our understanding as of right now is incomplete, our partial way of knowning will be surpassed by a fuller understanding. We also have a limited understanding of God now, but we will have a much fuller understanding that we will experience in His presence.
+
+*The analogy of childhood vs adulthood* --> Paul uses this to demonstrate the difference between an incomplete stage (us rn) vs a more complete one (Gods future coming)
+
+Paul alsso establishes love as the greatest out of faith, hope, andLove --> Because Love will continue throughout eternity.
