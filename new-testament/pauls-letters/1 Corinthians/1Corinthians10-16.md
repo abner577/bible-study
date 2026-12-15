@@ -65,7 +65,6 @@ Paul explains that no matter how spiritually gifted someone may be, their action
 
 *"Love keeps no record of wrongs"* --> 
 Psalm 103:12 (NIV): As far as the east is from the west, so far has he removed our transgressions from us.
-
 Hebrews 8:12 (NIV): For I will forgive their wickedness and will remember their sins no more.
 
 - Through his forgiveness, He no longer holds those forgiven sins against us. Additionally in verse 6 it says: "Love does not delight in evil but rejoices with the truth" --> Biblical love isnt simply accepting everything someone does. Genuine love is inseparable from truth and righteousness.
@@ -74,5 +73,36 @@ Hebrews 8:12 (NIV): For I will forgive their wickedness and will remember their 
 - Paul appears to be contrasting our present incomplete experience with the fullness we will experience when Chirst returns. Our understanding as of right now is incomplete, our partial way of knowning will be surpassed by a fuller understanding. We also have a limited understanding of God now, but we will have a much fuller understanding that we will experience in His presence.
 
 *The analogy of childhood vs adulthood* --> Paul uses this to demonstrate the difference between an incomplete stage (us rn) vs a more complete one (Gods future coming)
+Paul also establishes love as the greatest out of faith, hope, and Love --> Because Love will continue throughout eternity.
 
-Paul alsso establishes love as the greatest out of faith, hope, andLove --> Because Love will continue throughout eternity.
+## 1 Corinthians 14
+Intelligibility = speech or teacher that is clear and easy for listeners to understand.
+Edification = Building up, strengthening people spiritually and in their faith.
+
+Paul builds upon his teachings about spiritual gifts in chapter 12 and love in chapter 13 by explaining how spiritual gifts should be exercised during worship. He emphasizes the importance of prophecy, intelligibility, interpretation and order within the church. His central argument is that everything done within the church should contribute to the spiritual growth of the congregation rather than merely benefiting the individual exercising a gift.
+
+**1. Prophecy and speaking in tounge (vv. 1-19)**
+- Biblical prophecy isnt exclusively about predicting the future. It can also involve communicating a message revealed by God to instruct, encourage, or warn other. 
+- Speaking in tongues refers to a Spirit-given ability to speak in a language that the speaker has not ordinarily learned. 
+
+Verse 19 summarizes his position: "But in the church I would rather speak five intelligible words to instruct others than ten thousand words in a tongue."
+Paul would rather communicate something simple that genuinely helps someone than demonstrate an extraordinary spiritual gift that nobody understands. This connects to chapter 13. If love is the motivation behind exercising our spiritual gifts, then our priority should naturally be the spiritual well-being of others rather than our own spiritual recognition.
+
+**2. Be infants regarding evil, but adults in your thinking**
+- Paul is encouraging believers to demonstrate innocence concerning evil while developing maturity in their thinking ability and understanding. An infant has little knowledfe of wickedness, paul wants believers to resemble infants in that respect.
+- Connects well to Romans 16:19 "I want you to be wise about what is good, and innocent about what is evil."
+
+**3. Are tounges a sign for unbelivers or believers (vv. 22-25)**
+- In verse 22, he says tongues are a sign for unbelievers and prophecy is for believers. Yet in verses 23–25, he explains that tongues can drive unbelievers away while prophecy can lead them toward God. The key to understanding this is verse 21, where Paul references Isaiah 28:11–12. In Isaiah's time, God's people had repeatedly refused to listen to Him
+
+**4. Good order in worship (vv. 26-33)**
+Paul establishes requirements concerning how spiritual gifts should be exercised:
+- Everything must contribute to building up the church
+- Those speaking in tounges should speak one at a time, with interpretation
+- Prophetic messages should be carefully evaluated by others
+- Those exercising spiritual gifts should maintain self-control
+
+The thing about the women is like weird and very specific to the context and its more like being silent in those specific situations as opposed to always silent.
+
+**5. Did the word of God originate with you? (vv. 36-38)**
+- Paul is reubking the Corinthians through retorical questions. Hes asking them these questions with obvious answers because the Corinthians have repeatedly demonstrated pride in their knowledge and spiritual gifts, Paul is reminding them that they arent the source of Gods revelation or arent special.
