@@ -76,20 +76,20 @@ Hebrews 8:12 (NIV): For I will forgive their wickedness and will remember their 
 Paul also establishes love as the greatest out of faith, hope, and Love --> Because Love will continue throughout eternity.
 
 ## 1 Corinthians 14
-Intelligibility = speech or teacher that is clear and easy for listeners to understand.
+Intelligibility = speech or teaching that is clear and easy for listeners to understand.
 Edification = Building up, strengthening people spiritually and in their faith.
 
 Paul builds upon his teachings about spiritual gifts in chapter 12 and love in chapter 13 by explaining how spiritual gifts should be exercised during worship. He emphasizes the importance of prophecy, intelligibility, interpretation and order within the church. His central argument is that everything done within the church should contribute to the spiritual growth of the congregation rather than merely benefiting the individual exercising a gift.
 
 **1. Prophecy and speaking in tounge (vv. 1-19)**
-- Biblical prophecy isnt exclusively about predicting the future. It can also involve communicating a message revealed by God to instruct, encourage, or warn other. 
+- Biblical prophecy isnt exclusively about predicting the future. It can also involve communicating a message revealed by God to instruct, encourage, or warn others. 
 - Speaking in tongues refers to a Spirit-given ability to speak in a language that the speaker has not ordinarily learned. 
 
 Verse 19 summarizes his position: "But in the church I would rather speak five intelligible words to instruct others than ten thousand words in a tongue."
 Paul would rather communicate something simple that genuinely helps someone than demonstrate an extraordinary spiritual gift that nobody understands. This connects to chapter 13. If love is the motivation behind exercising our spiritual gifts, then our priority should naturally be the spiritual well-being of others rather than our own spiritual recognition.
 
 **2. Be infants regarding evil, but adults in your thinking**
-- Paul is encouraging believers to demonstrate innocence concerning evil while developing maturity in their thinking ability and understanding. An infant has little knowledfe of wickedness, paul wants believers to resemble infants in that respect.
+- Paul is encouraging believers to demonstrate innocence concerning evil while developing maturity in their thinking ability and understanding. An infant has little knowledge of wickedness, paul wants believers to resemble infants in that respect.
 - Connects well to Romans 16:19 "I want you to be wise about what is good, and innocent about what is evil."
 
 **3. Are tounges a sign for unbelivers or believers (vv. 22-25)**
@@ -106,3 +106,35 @@ The thing about the women is like weird and very specific to the context and its
 
 **5. Did the word of God originate with you? (vv. 36-38)**
 - Paul is reubking the Corinthians through retorical questions. Hes asking them these questions with obvious answers because the Corinthians have repeatedly demonstrated pride in their knowledge and spiritual gifts, Paul is reminding them that they arent the source of Gods revelation or arent special.
+
+## 1 Corinthians 15
+firstfruits = metaphorically speaking the people and spiritual blessing set apart and offered to God.
+
+Paul reminds the Corinthians of the foundational message of the gospel: Christ's death, burial and resurrection. He explains why the resurrection is essential to the Christian faith, how Christ's resurrection guarantees the future resurrection of believers, and how our mortal bodies will be transformed into imperishable, glorified bodies.
+
+**1. The resurrection of Christ (vv. 1-11)**
+1 Corinthians 15:10 (NIV): "But by the grace of God I am what I am, and his grace to me was not without effect." --> While Paul recognizes how hard he worked, hes not allowing his accomplishments to be a source of pride, instead he recognizes that Gods grace enabled him to accomplish the things that he has. And noticce how he says that Gods grace was NOT WITHOUT EFFECT. We receive Gods grace and we respond to it, we respond to our calling. Gods grace doesnt eliminate our responsibility to act, it doesnt enable us to sin more instead it enables and motivates us to act and get better.
+
+**2. The resurrection of the dead (vv. 12-34)**
+Some Corinthians were denying the future resurrection of the dead in general. Paul exposes the inconsistency in their thinking. If they believe that resurrection is impossible, then logically, Christ could not have been resurrected either. And without Christ resurrection, the apostles would be falsely testifying about God and their whole faith would be false and pointless essentially.
+
+Firstfruits are the first portion of their harvest to God as an offering. These firstfruits represented the beginning of a much larger harvest that was still to come. Paul uses this example to compare the relationship between Christ resurrection and our future resurrection.
+- The firstfruits: Christ's resurrection. & The remaining harvest: The future resurrection of those who belong to Christ.
+
+Verses 23–28 — The order of events
+1. Christ is resurrected as the firstfruits.
+2. When Christ returns, those who belong to Him will be resurrected.
+3. Christ will bring every opposing power and authority under His rule.
+4. Death, the final enemy, will be destroyed.
+5. Christ will hand over the kingdom to God the Father.
+
+**3. The resurrection body (vv. 35-58)**
+- Paul is describing the resurrection and the transformation of our bodies.
+*Verses 35-41 The analogy of the seed:*
+Paul uses the example of planting a seed. The seed that goes into the ground looks remarkably different from the plant that eventually grows from it. Nevertheless, there is continuity between the two. The plant comes from the seed. Similarly, our resurrected bodies will have continuity with our present bodies, but they will be transformed into something far greater.
+
+**4. The earthly and heavenly man (vv. 45-49)**
+- Adam represents our natural humanity. Through him, we share in a mortal human existence subject to sin, weakness and death. When Paul says that the natural came first and then the spiritual, he is describing the order of our existence. We first experience life in our natural, mortal bodies and will subsequently receive our glorified resurrection bodies. 
+
+Verses 50-54 -- Clothed with the imperishable
+- To be clothed with the imperishable means that our present mortal existence will be transformed into an immortal existence.
