@@ -108,12 +108,12 @@ The thing about the women is like weird and very specific to the context and its
 - Paul is reubking the Corinthians through retorical questions. Hes asking them these questions with obvious answers because the Corinthians have repeatedly demonstrated pride in their knowledge and spiritual gifts, Paul is reminding them that they arent the source of Gods revelation or arent special.
 
 ## 1 Corinthians 15
-firstfruits = metaphorically speaking the people and spiritual blessing set apart and offered to God.
+firstfruits = metaphorically speaking the people and spiritual blessings set apart and offered to God.
 
 Paul reminds the Corinthians of the foundational message of the gospel: Christ's death, burial and resurrection. He explains why the resurrection is essential to the Christian faith, how Christ's resurrection guarantees the future resurrection of believers, and how our mortal bodies will be transformed into imperishable, glorified bodies.
 
 **1. The resurrection of Christ (vv. 1-11)**
-1 Corinthians 15:10 (NIV): "But by the grace of God I am what I am, and his grace to me was not without effect." --> While Paul recognizes how hard he worked, hes not allowing his accomplishments to be a source of pride, instead he recognizes that Gods grace enabled him to accomplish the things that he has. And noticce how he says that Gods grace was NOT WITHOUT EFFECT. We receive Gods grace and we respond to it, we respond to our calling. Gods grace doesnt eliminate our responsibility to act, it doesnt enable us to sin more instead it enables and motivates us to act and get better.
+1 Corinthians 15:10 (NIV): "But by the grace of God I am what I am, and his grace to me was not without effect." --> While Paul recognizes how hard he worked, hes not allowing his accomplishments to be a source of pride, instead he recognizes that Gods grace enabled him to accomplish the things that he has. And notice how he says that Gods grace was NOT WITHOUT EFFECT. We receive Gods grace and we respond to it, we respond to our calling. Gods grace doesnt eliminate our responsibility to act, it doesnt enable us to sin more instead it enables and motivates us to act and get better.
 
 **2. The resurrection of the dead (vv. 12-34)**
 Some Corinthians were denying the future resurrection of the dead in general. Paul exposes the inconsistency in their thinking. If they believe that resurrection is impossible, then logically, Christ could not have been resurrected either. And without Christ resurrection, the apostles would be falsely testifying about God and their whole faith would be false and pointless essentially.
@@ -138,3 +138,5 @@ Paul uses the example of planting a seed. The seed that goes into the ground loo
 
 Verses 50-54 -- Clothed with the imperishable
 - To be clothed with the imperishable means that our present mortal existence will be transformed into an immortal existence.
+
+## 1 Corinthians 16
