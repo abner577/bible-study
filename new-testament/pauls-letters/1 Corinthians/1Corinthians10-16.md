@@ -140,3 +140,14 @@ Verses 50-54 -- Clothed with the imperishable
 - To be clothed with the imperishable means that our present mortal existence will be transformed into an immortal existence.
 
 ## 1 Corinthians 16
+Paul concludes his letter by giving instructions regarding a financial collection for believers in Jerusalem, explaining his future travel plans, and asking the Corinthians to welcome and respect Timothy. He finishes with personal greetings and encouragement to remain firm in their faith and do everything out of love.
+
+**1. The collection for the Lords people (vv. 1-4)**
+- Paul is organizing a financial collection from diff churches to support poor believers in Jerusalem. 
+His instructions are:
+- Each believer should set aside money on the first day of every week, according to their income.
+- They should accumulate the money before Paul arrives.
+- The Corinthians should select trustworthy representatives to deliver the collection to Jerusalem.
+- If it seems appropriate for Paul to travel to Jerusalem as well, those representative will accompany him.
+
+The collection also serves as an expression of unity between Jewish and Gentile believers.
