@@ -148,6 +148,6 @@ His instructions are:
 - Each believer should set aside money on the first day of every week, according to their income.
 - They should accumulate the money before Paul arrives.
 - The Corinthians should select trustworthy representatives to deliver the collection to Jerusalem.
-- If it seems appropriate for Paul to travel to Jerusalem as well, those representative will accompany him.
+- If it seems appropriate for Paul to travel to Jerusalem as well, he will accompany the representative
 
 The collection also serves as an expression of unity between Jewish and Gentile believers.

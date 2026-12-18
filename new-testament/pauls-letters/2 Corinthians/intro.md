@@ -16,7 +16,7 @@ Paul writes 1 Corinthians from Ephesus, addressing the churchs problems --> Prob
 | 2 Corinthians | Preserved in Scripture |
 
 **4. Why was 2 Corinthians written?**
-1. TO restore his relaitonship w the Corinthians --> Paul expresses his love for the church, explains his previous decisions and acknowledges their repentance. He wants them to understand that his harsh correction came from love rather than ange
+1. To restore his relaitonship w the Corinthians --> Paul expresses his love for the church, explains his previous decisions and acknowledges their repentance. He wants them to understand that his harsh correction came from love rather than anger
 2. To defend his apostleship --> Some Corinthians were questioning Paul's authority and being influenced by other teachers whom Paul sarcastically refers to as super-apostles in 2 Corinthians 11:5.
 3. To encourage generosity --> Paul reminds the Corinthians to complete the financial collection for the poor believers in Jerusalem that he introduced at the end of 1 Corinthians. He uses this opportunity to teach extensively about generosity, willingness and the heart posture behind giving.
 4. To address remainig sin and opposition --> Although many Corinthians had repented, others were still resisting Paul's teachings.
