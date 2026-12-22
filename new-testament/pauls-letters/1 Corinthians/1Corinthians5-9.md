@@ -14,7 +14,7 @@ Paul addresses a case of sexual immorality within the church, rebuking the congr
 - The yeast here represents the individual engaging in sinful behavior but also the congregations willingness to tolerate it. And notice how Paul tells them to become an unleavened batch *as they really are*. Because through Christ, weve truly received a new identity that is `who we really are`.
 
 **3. Judging those inside and outside the church (v. 9-13)**
-- Paul makes it very explicitly. He does not expect Christians to completely separate themselves from sinful people in the world. Otherwise, as he explains in verse 10, they would have to leave the world altogether.
+- Paul makes it very explicit. He does not expect Christians to completely separate themselves from sinful people in the world. Otherwise, as he explains in verse 10, they would have to leave the world altogether.
 - Its also important to distinguish between a believer struggling against sin and a believer willingly continuing in sin without repentance.
 - We should hold one another accountable because we have collectively committed ourselves to following Christ. We should not expect those who have not accepted Christ to live according to that same commitment.
 
@@ -32,7 +32,7 @@ Paul addresses lawsuits among believers, rebuking the Corinthians for their inab
 - Verse 12; Not everything is beneficial --> l. As Christians, we should not approach every decision by simply asking how much we can get away with without technically committing a sin. Instead, we should also consider whether our decisions glorify God
 - "I will not be mastered by anything" --> Something may not be inherently sinful, but if it beings to control our lives or interfere with our relationship with God it becomes spiritually problematic.
 
-*(v. 15-17 Our bodies are members of Christ)* --> Our physiccal bodies arent separate from our spiritual relationship with Christ. Sexual relations is NOT just a physical activity, you are sinning against your own body, what believers do with their bodies should reflect that relationship.
+*(v. 15-17 Our bodies are members of Christ)* --> Our physical bodies arent separate from our spiritual relationship with Christ. Sexual relations is NOT just a physical activity, you are sinning against your own body, what believers do with their bodies should reflect that relationship.
 
 *v. 18 FLEE from sexual immorality* --> There is a huge emphasis on the word FLEE, We must at all costs absolutely run away from it, dont even think about entertaining it even a little bit. Theres no other way around it, just look at the history you WILL FALL if you dont RUN from it.
 
