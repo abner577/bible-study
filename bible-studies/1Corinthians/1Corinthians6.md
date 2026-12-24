@@ -39,7 +39,6 @@ Read verses 1–6, then open the floor. After people have had a chance to discus
   2. “What I really want you guys to reflect on is why we’re so quick to run to somebody of this world instead of going to the Bible, going to God, and looking for the truth. I’ll tell you why. The world teaches us validate each other, the world teaches us to take sides, and naturally we go to sombody who we know is going to take our side. We want somebody to validate our feelings, tell us we were right about the situation, and tell us we handled it the right way."
   3. “But when we do that, what were really doing is we’re ducking the truth. We’re ducking what the Bible has to say. We know the answers to our problems are right here in God’s Word. But sometimes we don’t look because we don’t want to hear the truth.
   5. **Ask the group.** So I want you guys to think about something: “When you have a problem or need guidance, What’s the first thing you actually run back to? Do you run back to the world, or do you run back to God? Do you run back to the word?
-  6. “We need to always go back to the Word first. In this book right here lie the answers to all of our problems. Look up Bible verses or chapters about the situation you’re in or the question you have. Pray to God for discernment and understanding. Talk to Him, spend time with Him, and meditate on the situation with Him. He’ll give you the answer.”
 
 ### Verse 6 — How are we representing Jesus? (Main explanation)
 
