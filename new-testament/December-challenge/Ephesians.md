@@ -1,0 +1,49 @@
+## Intro
+- Ephesians is one of Pauls 4 Prison Epistles: alongisde Philippians, Colossians, and Philemon. Additonally, Ephesus was a major city that was particularly known for this worship of the goddess Artimeis.
+
+**Why was Ephesus written**
+- Ephesians doesnt appear to addrress a specific controversy or problem within the church, instead Paul writes to strengthen believers in their faith and explain what it means to live as followers of Christ.
+
+Main purposes:
+- Explain salvation through Gods grace rather than human works
+- Reinforce the unity of Jewish and Gentile believers
+- Explain believers new identity in Christ
+- Teach Christians how to live according to their faith
+- Prepare believers for spiritual warfare.
+
+**Structure of the book**
+Chapters	Main focus
+1–3	What God has done for us through Christ — salvation, grace, identity, and unity.
+4–6	How we should live in response — Christian conduct, relationships, and spiritual warfare.
+
+---
+
+## Ephesians 1
+Paul begins by praising God for the spiritual blessings believers receive through Christ, including adoption, redemption, forgiveness, and salvation through grace. He explains the Holy Spirit's role in securing our inheritance and concludes by praying that believers grow in their understanding of God, their hope, and his power.
+
+**Key reflections**
+1. Praising God despite our circumstances (v.3)
+- Paul is writing from imprisonment, yet his immediate response is to praise God rather than complain about his circumstances (and put it as the first thing in the letter). Our circumstances shouldnt determine our gratitude toward God. Even if our earthly situation may be hard at the moment we can remember all of the spiritual blessings that we have in Christ.
+
+2. The Holy Spirit as a guarantee (v. 13-14)
+Paul describes the Holy Spirit in two ways:
+    1. A seal: A mark that we belong to God
+    2. A deposit: A guarantee of the inheritance that awaits us
+
+- Anyone who doesnt have the Spirit of Christ doesnt belong to Christ.
+
+3. The power of God within us (v. 19-20)
+- The same spirit that raised Jesus from the dead lives within us and is at work within us.
+
+## Ephesians 2
+Paul reminds believers of their former lives in sin and how, through God's love, mercy, and grace, they have been made alive in Christ. He then explains how Christ has removed the hostility between Jews and Gentiles, uniting them into one body and reconciling them to God.
+
+**Key reflections**
+1. Remember where you came from (v. 1-5 & 12-13)
+- Remembering who we were before Christ should produce humility and gratitude, we should never develop a sense of spiritual superiority, because we ourselves WERE ONCE deserving of wrath just like everyone else.
+
+2. Saved by grace, created for good works (vv. 8-10)
+- We arent saved by good works but we are created in Christ Jesus in order to do good works. Good works are the result of salvation.
+
+3. Christ himself is our peace (vv. 14-18)
+- While Paul is specifically addressing the hostility between Jews and Gentiles, the broader principle is that our ONE shared identity in Christ transcends our earthly divisions like our political side, our religion, our beliefs, our race, etc.
