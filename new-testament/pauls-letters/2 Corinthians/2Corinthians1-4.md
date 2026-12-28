@@ -22,9 +22,23 @@ Verse 17 — The accusation against Paul
 Paul explains that he wrote his previous letter out of great distress and deep love for the Corinthians, not to cause them pain. He encourages the church to forgive and restore an offender who has received sufficient discipline, before describing how believers spread the knowledge of Christ through their ministry.
 
 **1. Forgiveness for the Offender (vv. 5-11)**
-- The important lesson here is taht the purpose of church discipline is restoration not condemnation. Once the punishment has served its purpose, that person has realized where they went wrong, etc. The church should forgive and comfortthe individual.
+- The important lesson here is that the purpose of church discipline is restoration not condemnation. Once the punishment has served its purpose, that person has realized where they went wrong, etc. The church should forgive and comfort the individual.
 
 Paul explains why in verse 11: --> "In order that Satan might not outwit us. For we are not unaware of his schemes." --> Satan can take advantage of our tolerance of sin and our unwillingness to forgive. Satan wants to break up the church he doesnt want us to be united.
 
 **2. Ministers of the New Covenant (vv. 12-17)**
 - What is significant is that the aroma is pleasing to God, regardless of how others receive it. To those who accept the gospel, it represents life; to those who reject it, it represents death. Our responsibility is to faithfully share the gospel, regardless of how others respond. Our obedience are pleasing to God even when we are rejected by others.
+
+## 2 Corinthians 3
+transient = temporary, fleeting, or passing
+Paul explains that the Corinthians themselves are evidence of the effectiveness of his ministry and the work of the Holy Spirit. He then compares the old covenant under Moses with the new covenant through Christ, emphasizing that the new covenant is more glorious and brings righteousness and freedom.
+
+**1. Letters of recommendation (v. 1-6)**
+- At the time traveling missionaries could carry letter of recommendation from other churches or respected individuals to establish their credibility. Paul is essentially asking, “Do we really need someone else to validate our ministry to you, or do we need you to validate our ministry to others?” His answer is no, because the Corinthians themselves are his letter of recommendation, their faith and spiritual transformation is living evidence of his ministry.
+- In Verse 5 Paul clarifies that his confidence doesnt come from his own abilitites but rather his confidence comes through Christ.
+
+**2. The Greater Glory of the New Covenant (v. 6-11)**
+For the letter kills, but the Spirit gives life. — 2 Corinthians 3:6 (NIV) --> The letter refers to the written law of the old covenant. Paul isnt saying that this was bad or evil but that it revealed sin and brought condemnation upon those who broke it, whithout providing them with the power to overcome sin. On the other hand, the new covenant brings forgiveness and righteousnesss through Christ.
+
+**3. Moses and the Veil (v. 12-18)**
+- After Moses spoke with God on Mount Sinai, his face became radiant because he had been in God's presence. The Israelites were afraid to approach him. Paul then uses the physical veil as a metaphor for spiritual blindness. --> Verses 14–15: When the Israelites read the old covenant without recognizing Jesus as its fulfillment, a spiritual veil remains over their hearts. But then in verse 16 --> When someone turns to the Lord, that veil is removed.

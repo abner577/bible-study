@@ -6,7 +6,7 @@ Having finished 1 Corinthians, we now move into a much more personal letter from
 Corinth was a diverse Roman city where wealth, social status, human wisdom and public recognition were highly valued. Paul had established the church there during his second missionary journey, spending approximately 18 months teaching and preaching the gospel (Acts 18). However, what has changed considerably is the relationship between Paul and the Corinthian church. Some Corinthians had begun questioning Paul's authority, criticizing his character and comparing him with other religious teachers who appeared more impressive by worldly standards. Paul's suffering, humility and apparent weaknesses were being used against him, as though they were evidence that he was not a legitimate apostle.
 
 **3. What happened between 1 and 2 Corinthians**
-Paul writes 1 Corinthians from Ephesus, addressing the churchs problems --> Problems continues, prompting Paul to make an unexpected and painful visit to Corinth --> Paul departs and writes another letter expressing his distress --> Titus vists Corinth and later meets Paul in Macedonia of their repentance. --> Paul writes 2 Corinthians from Macedonia, addressing their reconciliation and remaining problem.
+Paul writes 1 Corinthians from Ephesus, addressing the churchs problems --> Problems continues, prompting Paul to make an unexpected and painful visit to Corinth --> Paul departs and writes another letter expressing his distress --> Titus vists Corinth and later meets Paul in Macedonia of their repentance. --> Paul writes 2 Corinthians from Macedonia, addressing their reconciliation and remaining problems.
 
 | Letter | Status |
 |---|---|

@@ -47,3 +47,12 @@ Paul reminds believers of their former lives in sin and how, through God's love,
 
 3. Christ himself is our peace (vv. 14-18)
 - While Paul is specifically addressing the hostility between Jews and Gentiles, the broader principle is that our ONE shared identity in Christ transcends our earthly divisions like our political side, our religion, our beliefs, our race, etc.
+
+## Ephesians 3
+Paul explains the mystery of Christ: through the gospel, Gentiles and Jews are equal members of God's family and share in the same promises through Christ. He concludes by praying that believers are strengthened through the Holy Spirit and grow in their understanding of the immeasurable love of Christ.
+
+**1. The mystery of Christ (v. 2-6)**
+- In this context a mystery is something that was previously hidden and has now been revealed by God. Wha thad not been fully revealed was how Gentile would become equal heirs alongside Israel without need to become Jewish or follow the Mosaic Law.
+
+**2. The rulers and authorities in the heavenly realms (v. 10-11)**
+- Paul is reffering to spiritual beings and hes saying that the very existence of the church demonstrates Gods wisdom to the spiritual realm. By bringing Jews and Gentiles together into one body through Christ, God demonstrates his ability to overcome division and humanitys biggest problem: sin --> The church and gospel is therefore a demonstration of Gods wisdom.
