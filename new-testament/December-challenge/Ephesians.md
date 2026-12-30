@@ -67,10 +67,10 @@ Paul transitions from explaining what God has done for us through Christ to expl
 Paul emphasizes not only what we should do but also the heart behind our actions. Correcting someone, for example, should come from a genuine desire to help them grow
 
 **2. From infants to mature believers**
-- Your analogy of learning how to walk and talk again connects particularly well with verses 22–24, where Paul speaks about putting off our old self, renewing our minds, and putting on our new self. Putting our faith in Christ is the beginning of our spiritual journey. We must gradually unlearn sinful attitudes, habits, and perspectives that we acquired throughout our lives and replace them with those of Christ. Paul uses similar imagery in 1 Corinthians 3:1–3, describing spiritually immature believers as infants in Christ.
+- The analogy of learning how to walk and talk again is good, when Paul speaks about putting off our old self, renewing our minds, and putting on our new self. Putting our faith in Christ is the beginning of our spiritual journey not the end. We must gradually unlearn sinful attitudes, habits, and perspectives that we acquired throughout our lives living in the world (worlds standard) and replace them with those of Christ (Christ standard). Paul uses similar imagery in 1 Corinthians 3:1–3, describing spiritually immature believers as infants in Christ.
 
 **3. Do not give the devil a foothold (v. 27)**
-- In its immediate context, Paul is warning against allowing anger to remain unresolved, giving the devil an opportunity to exploit it. However, there is a broader application --> We should examine whether our habits create opportunities for sin. James 1:14–15 also reinforces your point about personal responsibility: we are tempted by our own evil desires, and those desires, when acted upon, give birth to sin.
+- In its immediate context, Paul is warning against allowing anger to remain unresolved, giving the devil an opportunity to exploit it. However, there is a broader application --> We should examine whether our habits create opportunities for sin. James 1:14–15 also reinforces my point about personal responsibility: we are tempted by our own evil desires, and those desires, when acted upon, give birth to sin.
 
 **4. Our speech reflects our hearts (v. 29)**
 “But the things that come out of a person's mouth come from the heart, and these defile them.” — Matthew 15:18 (NIV)
@@ -80,3 +80,22 @@ Ephesians 4:29 goes beyond profanity it speaks to gossip, insults, degradation, 
 
 **5. Forgiving as Christ forgave us (v. 32)**
 - Your reflection closely parallels Jesus' parable of the unmerciful servant in Matthew 18:21–35. A servant is forgiven an enormous debt but subsequently refuses to forgive someone who owes him considerably less. Our unwillingness to extend forgiveness contradicts the very grace we have received. It does not invalidate Christ's sacrifice, but it fails to reflect what that sacrifice teaches us and how it should transform us. 
+
+## Ephesians 5
+Paul continues explaining how Christians should live, emphasizing wisdom and living under the influence of the Holy Spirit. He concludes with instructions for Christian marriages, using Christ's relationship with the church as the model.
+
+**1. Do NOT entertain sin (v. 3-7, 11)**
+- Paul establishes a high standard for believers: there should not even be a hint of sexual immoralit --> Verse 11 also establishes our responsibility to expose sinful behavior rather than normalize it.
+
+**2. Understanding what pleases the Lord (v. 8-10, 15-17)**
+- When we neglect Scripture, we risk interpreting God according to our personal desires rather than the truth to reach us. Scripture is foundational to understanding God's character and moral will.
+
+**3. Whose influence are you under? (v. 18)**
+- Paul contrasts drunkenness, which leads to reckless living, with being filled with the Holy Spirit. The broader application is : what are we allowing to influence us? The world and drunkeness? Or the Holy Spirit?
+
+**4. Marriage as a reflection of Christ and the church (v. 21-33)**
+- Paul begins these instructions by establishing the principle of submitting to one another out of reverence for Christ.
+
+He then gives specific responsibilities:
+- Wives are called to submit to and respect their husbands.
+- Husbands are called to love their wives as Christ loved the church and gave himself up for her.

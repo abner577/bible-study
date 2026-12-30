@@ -56,3 +56,21 @@ Paul explains that the gospel reveals the glory of Christ, but spiritual blindne
 
 **3. Fixing our eyes on Eternity (verses 16-18)**
 Paul isnt minimizing the seriousness of earthly suffering but rather hes putting it into perspective when compared with the extreme magnitude of the eternal glory that awaits us. Fixing our eyes on what is unseen does not mean neglecting our earthly responsibilities --> It means that your eyes must be set on Him at all times no matter what happens. What does that look like practically? --> Hes the #1 priority in your life always, you live for Him and nothing else you are a servant of Christ above all.
+
+## 2 Corinthians 5
+Paul explains that our earthly bodies are temporary and that we look forward to receiving everlasting, glorified bodies from God. He then discusses how Christ's death reconciles us to God and how we have been entrusted with the responsibility of representing Christ and sharing the message of reconciliation.
+
+**1. Awaiting the New Body (verses 1-10)**
+- The earthly tent: Our current physical bodies, which are temporary, fragile and mortal.
+- The heavenly dwelling: Our glorified, resurrected bodies, which are eternal.
+- Being naked: Being without a body, rather than simply living in our current earthly bodies.
+- Being clothed: Receiving our glorified, resurrected bodies.
+
+- What Paul means by what is mortal may be swallowed up by life is that the sin and corruptness of this world that we are subject to because of its sinful nature will no longer affect us and we will be free from that.
+
+**2. Verse 16**
+- "So from now on we regard no one from a worldly point of view." --> Paul is saying that the way we view other people should change. We should no longer evaluate people primarily according from a "worldy point of view" so how the world views people (by their wealth, accomplishments, etc.) --> Paul acknowledges that Christ Himself was once regarded from a worldly perspective, without recognition of who He truly was. Now, through faith, Paul understands His true identity.
+
+**3. The ministry of Reconciliation (verses 18-21)**
+- To reconcile means to restore a broken relationship. Sin separated humanity from God, but through Christ's sacrifice, God made reconciliation possible. We have now been entrusted with sharing that message with others.
+"We are therefore Christ’s ambassadors, as though God were making his appeal through us." 2 Corinthians 5:20 --> An ambassador represents someone else's authority, they come with te authority of the one who sent them not their own authority. Thats a big responsibility, how are we represented His character through our conduct?
