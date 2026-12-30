@@ -42,3 +42,17 @@ For the letter kills, but the Spirit gives life. — 2 Corinthians 3:6 (NIV) -->
 
 **3. Moses and the Veil (v. 12-18)**
 - After Moses spoke with God on Mount Sinai, his face became radiant because he had been in God's presence. The Israelites were afraid to approach him. Paul then uses the physical veil as a metaphor for spiritual blindness. --> Verses 14–15: When the Israelites read the old covenant without recognizing Jesus as its fulfillment, a spiritual veil remains over their hearts. But then in verse 16 --> When someone turns to the Lord, that veil is removed.
+
+## 2 Corinthians 4
+Paul explains that the gospel reveals the glory of Christ, but spiritual blindness prevents some from recognizing it. He emphasizes that our human weakness demonstrates God's power and that we should not lose heart amid suffering because our temporary troubles are outweighed by the eternal glory that awaits us.
+
+**1. God of this Age (Satan)**
+- Paul is explaining how Satan spiritually blinds unbelievers, preventing them from recognizing the truth and glory of the gospel. This continues the analogy of the veil from chapter 3. Verse 5 emphasizes humility in ministry. We are not meant to draw attention to ourselves, but to Christ, recognizing that we are merely servants carrying His message.
+
+**2. Verse 7**
+- But we have this treasure in jars of clay to show that this all-surpassing power is from God and not from us. (NIV) --> The treasure represents the gospel and the knowledge of Gods glory through Christ. The jars of clay represent us as fragile, imperfect, and mortal human beings. Paul intentionally contrasts the extraordinary value of the treasure with the weakness of the container holding it. God works through imperfect and fragile people so that it becomes evident that the power comes from Him, not from us.
+
+- And then this connects to verse 8-9 despite everything that Paul experiencing and is currently experincing as he is written this, Gods power will sustain you.
+
+**3. Fixing our eyes on Eternity (verses 16-18)**
+Paul isnt minimizing the seriousness of earthly suffering but rather hes putting it into perspective when compared with the extreme magnitude of the eternal glory that awaits us. Fixing our eyes on what is unseen does not mean neglecting our earthly responsibilities --> It means that your eyes must be set on Him at all times no matter what happens. What does that look like practically? --> Hes the #1 priority in your life always, you live for Him and nothing else you are a servant of Christ above all.

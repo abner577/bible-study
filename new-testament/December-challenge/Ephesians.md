@@ -52,7 +52,31 @@ Paul reminds believers of their former lives in sin and how, through God's love,
 Paul explains the mystery of Christ: through the gospel, Gentiles and Jews are equal members of God's family and share in the same promises through Christ. He concludes by praying that believers are strengthened through the Holy Spirit and grow in their understanding of the immeasurable love of Christ.
 
 **1. The mystery of Christ (v. 2-6)**
-- In this context a mystery is something that was previously hidden and has now been revealed by God. Wha thad not been fully revealed was how Gentile would become equal heirs alongside Israel without need to become Jewish or follow the Mosaic Law.
+- In this context a mystery is something that was previously hidden and has now been revealed by God. What had not been fully revealed was how Gentile would become equal heirs alongside Israel without need to become Jewish or follow the Mosaic Law.
 
 **2. The rulers and authorities in the heavenly realms (v. 10-11)**
 - Paul is reffering to spiritual beings and hes saying that the very existence of the church demonstrates Gods wisdom to the spiritual realm. By bringing Jews and Gentiles together into one body through Christ, God demonstrates his ability to overcome division and humanitys biggest problem: sin --> The church and gospel is therefore a demonstration of Gods wisdom.
+
+## Ephesians 4
+sensuality = unrestrained lust, shamelessness
+
+Paul transitions from explaining what God has done for us through Christ to explaining how we should live in response. He emphasizes unity, spiritual maturity, renewal of the mind, abandoning our former ways of life, and reflecting Christ's love through our words and actions.
+
+**1. Doing everything in love (v. 2, 15, 16)**
+- The phrase "in love" appears 3 times in Ephesians 4
+Paul emphasizes not only what we should do but also the heart behind our actions. Correcting someone, for example, should come from a genuine desire to help them grow
+
+**2. From infants to mature believers**
+- Your analogy of learning how to walk and talk again connects particularly well with verses 22–24, where Paul speaks about putting off our old self, renewing our minds, and putting on our new self. Putting our faith in Christ is the beginning of our spiritual journey. We must gradually unlearn sinful attitudes, habits, and perspectives that we acquired throughout our lives and replace them with those of Christ. Paul uses similar imagery in 1 Corinthians 3:1–3, describing spiritually immature believers as infants in Christ.
+
+**3. Do not give the devil a foothold (v. 27)**
+- In its immediate context, Paul is warning against allowing anger to remain unresolved, giving the devil an opportunity to exploit it. However, there is a broader application --> We should examine whether our habits create opportunities for sin. James 1:14–15 also reinforces your point about personal responsibility: we are tempted by our own evil desires, and those desires, when acted upon, give birth to sin.
+
+**4. Our speech reflects our hearts (v. 29)**
+“But the things that come out of a person's mouth come from the heart, and these defile them.” — Matthew 15:18 (NIV)
+“For the mouth speaks what the heart is full of.” — Luke 6:45 (NIV)
+
+Ephesians 4:29 goes beyond profanity it speaks to gossip, insults, degradation, any speech that tears people down.
+
+**5. Forgiving as Christ forgave us (v. 32)**
+- Your reflection closely parallels Jesus' parable of the unmerciful servant in Matthew 18:21–35. A servant is forgiven an enormous debt but subsequently refuses to forgive someone who owes him considerably less. Our unwillingness to extend forgiveness contradicts the very grace we have received. It does not invalidate Christ's sacrifice, but it fails to reflect what that sacrifice teaches us and how it should transform us. 
