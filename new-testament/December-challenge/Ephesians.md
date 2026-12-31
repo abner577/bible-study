@@ -101,3 +101,23 @@ He then gives specific responsibilities:
 - Husbands are called to love their wives as Christ loved the church and gave himself up for her.
 
 ## Ephesians 6
+Paul concludes his instructions for Christian households by addressing relationships between children and parents, and slaves and masters. He then describes the armor of God, emphasizing spiritual warfare, standing firm in faith, and remaining constant in prayer.
+
+**1. Slaves and masters (v. 5-9)**
+Instructions rather than endorsement: Paul is addressing Christians living within an already established social institution. He is giving instructions on how to conduct themselves within it, rather than commanding people to own slaves or establishing slavery as a Christian institution. Paul does not explicitly call for the abolition of slavery here. However, neither does the passage command or establish slavery. Instead, it emphasizes spiritual equality, and the humane treatment of others within the historical circumstances of his audience.
+
+**2. The armor of God (v. 10-17)**
+- Paul reminds us that our ultimate struggle is not against flesh and blood but against spiritual forces of evil.
+Armor	Spiritual significance
+Belt of truth	Grounding ourselves in God's truth.
+Breastplate of righteousness	Living according to God's righteousness.
+Shoes of the gospel of peace	Being prepared and firmly grounded in the gospel.
+Shield of faith	Trusting God against temptation, doubt, and deception.
+Helmet of salvation	Remaining secure in our hope of salvation.
+Sword of the Spirit	Using God's Word to confront lies and resist temptation.
+
+And notice how Jesus himself demonstrates the use of the sword of the Spirit in Matthew 4:1-11 responding to each of Satan temptations with Scripture.
+
+**3. Praying on all occasions (v. 18-20)**
+- Paul encourages believers to pray continually, bringing all kinds of requests before God. Prayer should not be reserved exclusively for moments of desperation or hardship but should be a consistent part of our relationship with him.
+- Also notice this, Paul asks the Ephesians to pray for him so that the may preach the gospel fearlessly, despite being imprisoned his request isnt for his freedom but for his boldness.
