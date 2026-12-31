@@ -85,7 +85,7 @@ Ephesians 4:29 goes beyond profanity it speaks to gossip, insults, degradation, 
 Paul continues explaining how Christians should live, emphasizing wisdom and living under the influence of the Holy Spirit. He concludes with instructions for Christian marriages, using Christ's relationship with the church as the model.
 
 **1. Do NOT entertain sin (v. 3-7, 11)**
-- Paul establishes a high standard for believers: there should not even be a hint of sexual immoralit --> Verse 11 also establishes our responsibility to expose sinful behavior rather than normalize it.
+- Paul establishes a high standard for believers: there should not even be a hint of sexual immorality --> Verse 11 also establishes our responsibility to expose sinful behavior rather than normalize it.
 
 **2. Understanding what pleases the Lord (v. 8-10, 15-17)**
 - When we neglect Scripture, we risk interpreting God according to our personal desires rather than the truth to reach us. Scripture is foundational to understanding God's character and moral will.
@@ -99,3 +99,5 @@ Paul continues explaining how Christians should live, emphasizing wisdom and liv
 He then gives specific responsibilities:
 - Wives are called to submit to and respect their husbands.
 - Husbands are called to love their wives as Christ loved the church and gave himself up for her.
+
+## Ephesians 6
