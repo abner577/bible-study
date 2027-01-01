@@ -120,4 +120,4 @@ And notice how Jesus himself demonstrates the use of the sword of the Spirit in 
 
 **3. Praying on all occasions (v. 18-20)**
 - Paul encourages believers to pray continually, bringing all kinds of requests before God. Prayer should not be reserved exclusively for moments of desperation or hardship but should be a consistent part of our relationship with him.
-- Also notice this, Paul asks the Ephesians to pray for him so that the may preach the gospel fearlessly, despite being imprisoned his request isnt for his freedom but for his boldness.
+- Also notice this, Paul asks the Ephesians to pray for him so that he may preach the gospel fearlessly, despite being imprisoned his request isnt for his freedom but for his boldness.
